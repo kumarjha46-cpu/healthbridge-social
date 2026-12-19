@@ -1,96 +1,110 @@
 {
-  "entries": [
-    {
-      "date": "2026-12-10",
-      "market": "mixed",
-      "carousel_topic": "single images: recovery after discharge; which city poll; cancer second opinion",
-      "carousel_hook": "Discharged doesn't mean done. Is your trip home planned?",
-      "video_topic": "not a hospital / what we do",
-      "video_hook": "We are not a hospital. Here's what we actually do."
-    },
-    {
-      "date": "2026-12-11",
-      "market": "mixed",
-      "carousel_topic": "single images: itemised estimate; which city; fit-to-fly",
-      "carousel_hook": "Would you pay a hospital bill you can't read?",
-      "video_topic": "recovery after treatment",
-      "video_hook": "Your treatment ends. Your recovery doesn't."
-    },
-    {
-      "date": "2026-12-12",
-      "market": "mixed",
-      "carousel_topic": "single images: spine surgery questions; hospital choice poll (A/B/C/D what matters most); 24x7 coordinator",
-      "carousel_hook": "Told you need spine surgery? Ask these 5 questions first",
-      "video_topic": "IVF where to start",
-      "video_hook": "IVF abroad? Where do couples even start?"
-    },
-    {
-      "date": "2026-12-13",
-      "market": "mixed",
-      "carousel_topic": "single images: transplant planning; myth language; not a hospital",
-      "carousel_hook": "Transplant abroad? The planning starts long before the flight",
-      "video_topic": "NABH accreditation",
-      "video_hook": "What does NABH accreditation mean for you?"
-    },
-    {
-      "date": "2026-12-14",
-      "market": "mixed",
-      "carousel_topic": "single images: facilitator questions; myth quality of care; free hospital estimates",
-      "carousel_hook": "Paying someone to arrange treatment abroad? Ask these 6 first",
-      "video_topic": "one message, seven steps",
-      "video_hook": "One WhatsApp message. Seven steps to treatment."
-    },
-    {
-      "date": "2026-12-15",
-      "market": "mixed",
-      "carousel_topic": "single images: hair transplant accreditation; myth language; 24x7 coordinator",
-      "carousel_hook": "Cheapest clinic online? Check these 6 things first",
-      "video_topic": "cancer second opinion",
-      "video_hook": "Cancer treatment abroad? Get a second opinion first."
-    },
-    {
-      "date": "2026-12-16",
-      "market": "mixed",
-      "carousel_topic": "single images: medical visa 4 steps; which city poll (A/B/C/D city); what we do",
-      "carousel_hook": "Your visa can be the easiest part of treatment in India",
-      "video_topic": "knee and hip replacement journey",
-      "video_hook": "Your knee hurts every step. The wait for surgery: months."
-    },
-    {
-      "date": "2026-12-17",
-      "market": "Bangladesh",
-      "carousel_topic": "packing checklist when taking a parent to India for treatment (6 things)",
-      "carousel_hook": "Taking your parent to India for treatment? Pack these 6 first",
-      "video_topic": "how long to stay in India: ask for hospital days, recovery days, fit-to-fly date in writing",
-      "video_hook": "How long will we be away from home?"
-    },
-    {
-      "date": "2026-12-18",
-      "market": "Iraq & Gulf",
-      "carousel_topic": "first 48 hours after landing in India for treatment (behind the scenes of coordination: flight details, pickup, rest, day-1 documents, interpreter, 24x7 family contact)",
-      "carousel_hook": "Landing in India for treatment? Your first 48 hours, step by step",
-      "video_topic": "father needs heart surgery: compare before you choose (send reports, free written opinions + itemised estimates, travel help)",
-      "video_hook": "Your father needs heart surgery. Where do you even start?"
-    }
-  ],
-  "followers": [
-    {
-      "date": "2026-12-10",
-      "instagram": null,
-      "facebook": 4,
-      "linkedin": null
-    },
-    {
-      "date": "2026-12-17",
-      "instagram": 4,
-      "facebook": 5,
-      "linkedin": 1
-    },
-    {
-      "date": "2026-12-18",
-      "instagram": 4,
-      "facebook": 5,
-      "linkedin": 1
-    }
-  ]
+ "entries": [
+  {
+   "date": "2026-12-10",
+   "market": "mixed",
+   "carousel_topic": "single images: recovery after discharge; which city poll; cancer second opinion",
+   "carousel_hook": "Discharged doesn't mean done. Is your trip home planned?",
+   "video_topic": "not a hospital / what we do",
+   "video_hook": "We are not a hospital. Here's what we actually do."
+  },
+  {
+   "date": "2026-12-11",
+   "market": "mixed",
+   "carousel_topic": "single images: itemised estimate; which city; fit-to-fly",
+   "carousel_hook": "Would you pay a hospital bill you can't read?",
+   "video_topic": "recovery after treatment",
+   "video_hook": "Your treatment ends. Your recovery doesn't."
+  },
+  {
+   "date": "2026-12-12",
+   "market": "mixed",
+   "carousel_topic": "single images: spine surgery questions; hospital choice poll (A/B/C/D what matters most); 24x7 coordinator",
+   "carousel_hook": "Told you need spine surgery? Ask these 5 questions first",
+   "video_topic": "IVF where to start",
+   "video_hook": "IVF abroad? Where do couples even start?"
+  },
+  {
+   "date": "2026-12-13",
+   "market": "mixed",
+   "carousel_topic": "single images: transplant planning; myth language; not a hospital",
+   "carousel_hook": "Transplant abroad? The planning starts long before the flight",
+   "video_topic": "NABH accreditation",
+   "video_hook": "What does NABH accreditation mean for you?"
+  },
+  {
+   "date": "2026-12-14",
+   "market": "mixed",
+   "carousel_topic": "single images: facilitator questions; myth quality of care; free hospital estimates",
+   "carousel_hook": "Paying someone to arrange treatment abroad? Ask these 6 first",
+   "video_topic": "one message, seven steps",
+   "video_hook": "One WhatsApp message. Seven steps to treatment."
+  },
+  {
+   "date": "2026-12-15",
+   "market": "mixed",
+   "carousel_topic": "single images: hair transplant accreditation; myth language; 24x7 coordinator",
+   "carousel_hook": "Cheapest clinic online? Check these 6 things first",
+   "video_topic": "cancer second opinion",
+   "video_hook": "Cancer treatment abroad? Get a second opinion first."
+  },
+  {
+   "date": "2026-12-16",
+   "market": "mixed",
+   "carousel_topic": "single images: medical visa 4 steps; which city poll (A/B/C/D city); what we do",
+   "carousel_hook": "Your visa can be the easiest part of treatment in India",
+   "video_topic": "knee and hip replacement journey",
+   "video_hook": "Your knee hurts every step. The wait for surgery: months."
+  },
+  {
+   "date": "2026-12-17",
+   "market": "Bangladesh",
+   "carousel_topic": "packing checklist when taking a parent to India for treatment (6 things)",
+   "carousel_hook": "Taking your parent to India for treatment? Pack these 6 first",
+   "video_topic": "how long to stay in India: ask for hospital days, recovery days, fit-to-fly date in writing",
+   "video_hook": "How long will we be away from home?"
+  },
+  {
+   "date": "2026-12-18",
+   "market": "Iraq & Gulf",
+   "carousel_topic": "first 48 hours after landing in India for treatment (behind the scenes of coordination: flight details, pickup, rest, day-1 documents, interpreter, 24x7 family contact)",
+   "carousel_hook": "Landing in India for treatment? Your first 48 hours, step by step",
+   "video_topic": "father needs heart surgery: compare before you choose (send reports, free written opinions + itemised estimates, travel help)",
+   "video_hook": "Your father needs heart surgery. Where do you even start?"
+  },
+  {
+   "date": "2026-12-19",
+   "market": "Africa",
+   "carousel_topic": "founder's tip: 6 things to send before asking a hospital in India for a cost estimate (reports/scans, doctor's summary, medicines, other conditions, who travels and when, questions in writing)",
+   "carousel_hook": "Asking a hospital in India for an estimate? Send these 6 first",
+   "video_topic": "mother needs brain surgery: calm first step (send scans on WhatsApp, only hospitals you choose, free written opinions + estimates, travel help, you don't decide alone)",
+   "video_hook": "Mum needs brain surgery. Far from home."
+  }
+ ],
+ "followers": [
+  {
+   "date": "2026-12-10",
+   "instagram": null,
+   "facebook": 4,
+   "linkedin": null
+  },
+  {
+   "date": "2026-12-17",
+   "instagram": 4,
+   "facebook": 5,
+   "linkedin": 1
+  },
+  {
+   "date": "2026-12-18",
+   "instagram": 4,
+   "facebook": 5,
+   "linkedin": 1
+  },
+  {
+   "date": "2026-12-19",
+   "instagram": 4,
+   "facebook": 5,
+   "linkedin": 1
+  }
+ ]
 }
