@@ -114,6 +114,20 @@
       "video_a_topic": "POV hidden costs outside the estimate (Ammu's surgery); ask every hospital in writing what's not included",
       "video_a_hook": "You budgeted for Ammu's surgery. Not for this.",
       "video_b_hook": "The hospital bill isn't the only bill."
+    },
+    {
+      "date": "2026-12-24",
+      "market": "Iraq & Gulf",
+      "carousel_topic": "6 papers to get before leaving hospital in India / flying home (discharge summary, medicine list, reports & scans, follow-up plan, fit-to-fly letter, final bill & receipts)",
+      "carousel_hook": "Leaving hospital in India? Don't fly home without these 6 papers",
+      "video_a_topic": "POV Yumma's surgery done: papers to get before the flight home; your doctor back home will ask for every one",
+      "video_a_hook": "Yumma's surgery is done. Now, the flight home.",
+      "video_b_hook": "Your doctor back home will ask for this.",
+      "published": {
+        "facebook_carousel": "1459681930563742_122113993761571569 (published immediately; scheduling param not accepted by create_multi_photo_post)",
+        "linkedin_carousel": "urn:li:ugcPost:7541711944551063552"
+      },
+      "guide_cta": true
     }
   ],
   "followers": [
@@ -165,6 +179,14 @@
     {
       "date": "2026-12-23",
       "instagram": 7,
+      "facebook": 8,
+      "linkedin": 2,
+      "youtube": null,
+      "note": "YouTube unavailable (Windsor YouTube API quota used up)"
+    },
+    {
+      "date": "2026-12-24",
+      "instagram": 8,
       "facebook": 8,
       "linkedin": 2,
       "youtube": null,
