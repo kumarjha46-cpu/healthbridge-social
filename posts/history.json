@@ -128,6 +128,20 @@
         "linkedin_carousel": "urn:li:ugcPost:7541711944551063552"
       },
       "guide_cta": true
+    },
+    {
+      "date": "2026-12-25",
+      "market": "Africa",
+      "carousel_topic": "scared parent refuses to travel for surgery: 5 gentle things that help (listen first; video consultation with the doctor before any flight; read the written plan together; say who goes with her; answer small worries: food, prayer, language, phone) + 'her decision, your support'",
+      "carousel_hook": "Mama refuses to travel for her surgery?",
+      "video_a_topic": "POV parent says no to surgery in India: fear of the unknown; ask the hospital for a video call with the doctor before any flight; then ask again",
+      "video_a_hook": "Mama said no to surgery in India.",
+      "video_b_hook": "Mama's biggest fear? Not the surgery.",
+      "published": {
+        "facebook_carousel": "1459681930563742_122114376717571569 (published immediately)",
+        "linkedin_carousel": "urn:li:ugcPost:7542073365700878336"
+      },
+      "guide_cta": false
     }
   ],
   "followers": [
@@ -191,6 +205,13 @@
       "linkedin": 2,
       "youtube": null,
       "note": "YouTube unavailable (Windsor YouTube API quota used up)"
+    },
+    {
+      "date": "2026-12-25",
+      "instagram": 8,
+      "facebook": 8,
+      "linkedin": 2,
+      "youtube": 2
     }
   ]
 }
