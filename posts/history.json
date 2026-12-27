@@ -155,6 +155,19 @@
     "facebook_carousel": "1459681930563742_122114753973571569 (published immediately; scheduling param rejected)",
     "linkedin_carousel": "urn:li:ugcPost:7542436046316376064"
    }
+  },
+  {
+   "date": "2026-12-27",
+   "market": "Iraq & Gulf",
+   "carousel_topic": "knee replacement: plan the weeks after surgery (how long to stay nearby in writing; physio sessions in estimate; stay with a lift; airport wheelchair help; flexible return date, doctor decides fit to fly; written physio plan home)",
+   "carousel_hook": "Baba's knee surgery is booked. Nobody plans the weeks after.",
+   "video_a_topic": "POV knee surgery done, can we fly home tomorrow? Surgery one day, recovery longer: ask how long to stay nearby, physio, stay with a lift, doctor decides when to fly",
+   "video_a_hook": "Baba's knee surgery is done. Can we fly home tomorrow?",
+   "video_b_hook": "The hotel mistake families make after knee surgery.",
+   "published": {
+    "facebook_carousel": "1459681930563742_122115087753571569",
+    "linkedin_carousel": "urn:li:ugcPost:7542796796448677888"
+   }
   }
  ],
  "followers": [
@@ -232,6 +245,14 @@
    "facebook": 7,
    "linkedin": 3,
    "youtube": 2
+  },
+  {
+   "date": "2026-12-27",
+   "instagram": 13,
+   "facebook": 7,
+   "linkedin": 3,
+   "youtube": null,
+   "note": "YouTube unavailable (Windsor YouTube API quota used up)"
   }
  ]
 }
