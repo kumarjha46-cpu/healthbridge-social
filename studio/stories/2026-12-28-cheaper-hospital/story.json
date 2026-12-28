@@ -1,0 +1,460 @@
+{
+ "slug": "2026-12-28-cheaper-hospital",
+ "topic": "4 questions before accepting a hospital estimate",
+ "guide_from": 9,
+ "no_caption": [
+  0,
+  1,
+  17
+ ],
+ "no_wipe": [
+  "D"
+ ],
+ "caption_y": {
+  "9": 1570,
+  "11": 1112,
+  "12": 1112,
+  "13": 1112,
+  "14": 1112,
+  "15": 1112
+ },
+ "gaps": [
+  0.2,
+  0.95,
+  0.4,
+  0.3,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.85,
+  0.55,
+  0.45,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5,
+  0.4,
+  2.0
+ ],
+ "scenes": [
+  [
+   "A",
+   0,
+   0
+  ],
+  [
+   "B",
+   2,
+   -0.12
+  ],
+  [
+   "C",
+   3,
+   -0.14
+  ],
+  [
+   "D",
+   9,
+   -0.1
+  ],
+  [
+   "E",
+   10,
+   -0.14
+  ],
+  [
+   "F",
+   11,
+   -0.16
+  ],
+  [
+   "H",
+   16,
+   -0.14
+  ],
+  [
+   "I",
+   17,
+   -0.12
+  ]
+ ],
+ "say": {
+  "ru": {
+   "16": "Хелсбридж собирает письменные сметы из больниц, которые выбираете вы. Бесплатно."
+  },
+  "ar": {}
+ },
+ "lines": {
+  "en": [
+   "This family picked the cheaper hospital.",
+   "And it cost them more.",
+   "The estimate looked perfect. One page. One price.",
+   "Then came the extras.",
+   "The knee implant.",
+   "Intensive care.",
+   "Medicines and tests.",
+   "Three more days.",
+   "And nobody had told them.",
+   "Wait! Let's rewind.",
+   "Before you say yes, ask the hospital four questions.",
+   "One. How many days in the room, and how many in intensive care?",
+   "Two. Is the implant included?",
+   "Three. Are medicines and tests included?",
+   "Four. What do we pay if we stay longer?",
+   "Get every answer in writing. Now you can really compare.",
+   "At Healthbridge, we collect written estimates from the hospitals you choose. For free.",
+   "Send this to someone planning treatment in India."
+  ],
+  "ar": [
+   "هذه العائلة اختارت المستشفى الأرخص.",
+   "لكنها دفعت أكثر.",
+   "بدا التقدير ممتازًا. صفحة واحدة، وسعر واحد.",
+   "ثم بدأت المصاريف الإضافية.",
+   "مفصل الركبة.",
+   "العناية المركزة.",
+   "الأدوية والتحاليل.",
+   "ثلاثة أيام إضافية.",
+   "ولم يخبرهم أحد.",
+   "لحظة! لنرجع إلى البداية.",
+   "قبل أن توافق، اسأل المستشفى أربعة أسئلة.",
+   "أولًا، كم يومًا في الغرفة، وكم في العناية المركزة؟",
+   "ثانيًا، هل السعر يشمل المفصل؟",
+   "ثالثًا، هل الأدوية والتحاليل مشمولة؟",
+   "رابعًا، ماذا ندفع إذا طالت الإقامة؟",
+   "اطلب كل إجابة مكتوبة. الآن يمكنك المقارنة.",
+   "في هيلث بريدج، نجمع لك تقديرات مكتوبة من المستشفيات التي تختارها. مجانًا.",
+   "أرسل هذا الفيديو لمن يخطط للعلاج في الهند."
+  ],
+  "bn": [
+   "এই পরিবার সবচেয়ে সস্তা হাসপাতাল বেছে নিয়েছিল।",
+   "কিন্তু খরচ হলো আরও বেশি।",
+   "হিসাবটা দেখতে দারুণ ছিল। এক পাতা। এক দাম।",
+   "তারপর শুরু হলো বাড়তি খরচ।",
+   "হাঁটুর ইমপ্ল্যান্ট।",
+   "আইসিইউর খরচ।",
+   "ওষুধ আর টেস্ট।",
+   "আরও তিন দিন।",
+   "কেউ তাদের আগে বলেনি।",
+   "দাঁড়ান! শুরু থেকে দেখি।",
+   "রাজি হওয়ার আগে, হাসপাতালকে চারটি প্রশ্ন করুন।",
+   "এক। রুমে কত দিন, আর আইসিইউতে কত দিন?",
+   "দুই। ইমপ্ল্যান্টের দাম কি এর মধ্যে আছে?",
+   "তিন। ওষুধ আর টেস্ট কি এর মধ্যে আছে?",
+   "চার। বেশি দিন থাকতে হলে কত টাকা লাগবে?",
+   "সব উত্তর লিখিতভাবে নিন। এবার তুলনা করতে পারবেন।",
+   "হেলথব্রিজ আপনার পছন্দের হাসপাতালগুলো থেকে লিখিত হিসাব এনে দেয়। বিনামূল্যে।",
+   "ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে ভিডিওটা পাঠান।"
+  ],
+  "ru": [
+   "Эта семья выбрала больницу подешевле.",
+   "И заплатила больше.",
+   "Смета выглядела отлично. Одна страница. Одна цена.",
+   "А потом начались доплаты.",
+   "Имплант колена.",
+   "Реанимация.",
+   "Лекарства и анализы.",
+   "Ещё три дня.",
+   "И никто их не предупредил.",
+   "Стоп! Давайте вернёмся назад.",
+   "Прежде чем согласиться, задайте больнице четыре вопроса.",
+   "Первый. Сколько дней в палате и сколько в реанимации?",
+   "Второй. Входит ли в цену имплант?",
+   "Третий. Включены ли лекарства и анализы?",
+   "Четвёртый. Сколько доплачивать, если остаться дольше?",
+   "Попросите ответить письменно. Теперь можно сравнивать.",
+   "Healthbridge собирает письменные сметы из больниц, которые выбираете вы. Бесплатно.",
+   "Отправьте это видео тому, кто планирует лечение в Индии."
+  ],
+  "fr": [
+   "Cette famille a choisi l'hôpital le moins cher.",
+   "Et elle a payé plus cher.",
+   "Le devis semblait parfait. Une page. Un prix.",
+   "Puis les suppléments sont arrivés.",
+   "La prothèse du genou.",
+   "Les soins intensifs.",
+   "Les médicaments et les examens.",
+   "Trois jours de plus.",
+   "Et personne ne les avait prévenus.",
+   "Attendez ! On revient au début.",
+   "Avant de dire oui, posez quatre questions à l'hôpital.",
+   "Un. Combien de jours en chambre, et combien en soins intensifs ?",
+   "Deux. La prothèse est-elle comprise ?",
+   "Trois. Les médicaments et les examens sont-ils compris ?",
+   "Quatre. Combien paie-t-on si on reste plus longtemps ?",
+   "Demandez chaque réponse par écrit. Vous pouvez enfin comparer.",
+   "Healthbridge réunit les devis écrits des hôpitaux que vous choisissez. Gratuitement.",
+   "Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde."
+  ]
+ },
+ "labels": {
+  "en": {
+   "h1": "The cheaper hospital",
+   "h2": "cost them MORE",
+   "cheap": "CHEAPER",
+   "ill": "Illustrative story",
+   "est": "Estimate",
+   "tot": "Total",
+   "bill": "BILL",
+   "ex": "+ EXTRA",
+   "items": [
+    "Knee implant",
+    "Intensive care",
+    "Medicines, tests",
+    "3 more days"
+   ],
+   "p1": "1 page",
+   "p2": "1 price",
+   "rew": "REWIND",
+   "four": "Ask these 4 first",
+   "room": "ROOM",
+   "icu": "INTENSIVE CARE",
+   "day": "days",
+   "inc": "Included?",
+   "more": "More days = ?",
+   "cmp": "Now compare",
+   "rows": [
+    "Room + ICU",
+    "Implant",
+    "Medicines",
+    "Extra days"
+   ],
+   "A": "Hospital A",
+   "B": "Hospital B",
+   "C": "Hospital C",
+   "free": "FREE",
+   "wr": "Written estimates",
+   "send": "Send this to someone",
+   "send2": "planning treatment in India",
+   "disc": "Licensed hospitals provide all medical care."
+  },
+  "ar": {
+   "h1": "المستشفى الأرخص",
+   "h2": "كلّفهم أكثر",
+   "cheap": "الأرخص",
+   "ill": "قصة توضيحية",
+   "est": "تقدير التكلفة",
+   "tot": "المجموع",
+   "bill": "الفاتورة",
+   "ex": "+ إضافي",
+   "items": [
+    "مفصل الركبة",
+    "العناية المركزة",
+    "أدوية وتحاليل",
+    "٣ أيام إضافية"
+   ],
+   "p1": "صفحة واحدة",
+   "p2": "سعر واحد",
+   "rew": "إلى البداية",
+   "four": "اسأل هذه الأربعة أولًا",
+   "room": "الغرفة",
+   "icu": "العناية المركزة",
+   "day": "أيام",
+   "inc": "مشمول؟",
+   "more": "أيام إضافية = ؟",
+   "cmp": "الآن قارن",
+   "rows": [
+    "الغرفة والعناية",
+    "المفصل",
+    "الأدوية",
+    "أيام إضافية"
+   ],
+   "A": "مستشفى أ",
+   "B": "مستشفى ب",
+   "C": "مستشفى ج",
+   "free": "مجانًا",
+   "wr": "تقديرات مكتوبة",
+   "send": "أرسل هذا الفيديو",
+   "send2": "لمن يخطط للعلاج في الهند",
+   "disc": "الرعاية الطبية تقدّمها مستشفيات مرخّصة."
+  },
+  "bn": {
+   "h1": "সস্তা হাসপাতালেই",
+   "h2": "খরচ হলো বেশি",
+   "cheap": "সস্তা",
+   "ill": "কাল্পনিক গল্প",
+   "est": "খরচের হিসাব",
+   "tot": "মোট",
+   "bill": "বিল",
+   "ex": "+ বাড়তি",
+   "items": [
+    "হাঁটুর ইমপ্ল্যান্ট",
+    "আইসিইউ",
+    "ওষুধ আর টেস্ট",
+    "আরও ৩ দিন"
+   ],
+   "p1": "এক পাতা",
+   "p2": "এক দাম",
+   "rew": "শুরু থেকে",
+   "four": "আগে এই ৪টি প্রশ্ন",
+   "room": "রুম",
+   "icu": "আইসিইউ",
+   "day": "দিন",
+   "inc": "এর মধ্যে আছে?",
+   "more": "বাড়তি দিন = ?",
+   "cmp": "এবার তুলনা করুন",
+   "rows": [
+    "রুম ও আইসিইউ",
+    "ইমপ্ল্যান্ট",
+    "ওষুধ",
+    "বাড়তি দিন"
+   ],
+   "A": "হাসপাতাল ক",
+   "B": "হাসপাতাল খ",
+   "C": "হাসপাতাল গ",
+   "free": "বিনামূল্যে",
+   "wr": "লিখিত হিসাব",
+   "send": "এমন কাউকে পাঠান",
+   "send2": "যিনি ভারতে চিকিৎসার কথা ভাবছেন",
+   "disc": "চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।"
+  },
+  "ru": {
+   "h1": "Дешёвая больница",
+   "h2": "обошлась ДОРОЖЕ",
+   "cheap": "ДЕШЕВЛЕ",
+   "ill": "Вымышленная история",
+   "est": "Смета",
+   "tot": "Итого",
+   "bill": "СЧЁТ",
+   "ex": "+ ДОПЛАТА",
+   "items": [
+    "Имплант колена",
+    "Реанимация",
+    "Лекарства, анализы",
+    "Ещё 3 дня"
+   ],
+   "p1": "1 страница",
+   "p2": "1 цена",
+   "rew": "НАЗАД",
+   "four": "Сначала 4 вопроса",
+   "room": "ПАЛАТА",
+   "icu": "РЕАНИМАЦИЯ",
+   "day": "дни",
+   "inc": "Входит в цену?",
+   "more": "Ещё дни = ?",
+   "cmp": "Теперь сравните",
+   "rows": [
+    "Палата, реанимация",
+    "Имплант",
+    "Лекарства",
+    "Доп. дни"
+   ],
+   "A": "Больница А",
+   "B": "Больница Б",
+   "C": "Больница В",
+   "free": "БЕСПЛАТНО",
+   "wr": "Письменные сметы",
+   "send": "Отправьте тому,",
+   "send2": "кто планирует лечение в Индии",
+   "disc": "Медицинскую помощь оказывают лицензированные больницы."
+  },
+  "fr": {
+   "h1": "L'hôpital le moins cher",
+   "h2": "a coûté PLUS cher",
+   "cheap": "MOINS CHER",
+   "ill": "Histoire fictive",
+   "est": "Devis",
+   "tot": "Total",
+   "bill": "FACTURE",
+   "ex": "+ SUPPLÉMENT",
+   "items": [
+    "Prothèse du genou",
+    "Soins intensifs",
+    "Médicaments, examens",
+    "3 jours de plus"
+   ],
+   "p1": "1 page",
+   "p2": "1 prix",
+   "rew": "RETOUR",
+   "four": "D'abord 4 questions",
+   "room": "CHAMBRE",
+   "icu": "SOINS INTENSIFS",
+   "day": "jours",
+   "inc": "Compris ?",
+   "more": "Jours en plus = ?",
+   "cmp": "Comparez",
+   "rows": [
+    "Chambre et soins",
+    "Prothèse",
+    "Médicaments",
+    "Jours en plus"
+   ],
+   "A": "Hôpital A",
+   "B": "Hôpital B",
+   "C": "Hôpital C",
+   "free": "GRATUIT",
+   "wr": "Devis écrits",
+   "send": "Envoyez ceci à quelqu'un",
+   "send2": "qui prépare un traitement en Inde",
+   "disc": "Les soins sont assurés par des hôpitaux agréés."
+  }
+ },
+ "posts": {
+  "en": {
+   "yt_title": "The cheaper hospital cost them MORE #Shorts",
+   "caption": "The cheaper hospital cost them more. 😳\n\nBefore you say yes to an estimate, ask:\n1️⃣ How many days in the room, and how many in ICU?\n2️⃣ Is the implant included?\n3️⃣ Are medicines and tests included?\n4️⃣ What do we pay if we stay longer?\n\nGet every answer in writing. Then compare.\n\n📤 Send this to someone planning treatment in India.\nWhich question would you ask first?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nIllustrative story. Licensed hospitals provide all medical care.\n\n#TreatmentInIndia #MedicalTravel #Kenya #Nigeria #HealthbridgeInternational",
+   "yt_tags": [
+    "treatment in India",
+    "medical tourism India",
+    "hospital estimate",
+    "surgery cost India",
+    "knee replacement India",
+    "Kenya",
+    "Nigeria",
+    "Healthbridge International"
+   ]
+  },
+  "ar": {
+   "yt_title": "المستشفى الأرخص كلّفهم أكثر! ٤ أسئلة قبل العلاج في الهند #Shorts",
+   "caption": "المستشفى الأرخص كلّفهم أكثر. 😳\n\nقبل أن توافق على تقدير التكلفة، اسأل:\n1️⃣ كم يومًا في الغرفة، وكم في العناية المركزة؟\n2️⃣ هل السعر يشمل المفصل؟\n3️⃣ هل الأدوية والتحاليل مشمولة؟\n4️⃣ ماذا ندفع إذا طالت الإقامة؟\n\nاطلب كل إجابة مكتوبة، ثم قارن.\n\n📤 أرسل الفيديو لمن يخطط للعلاج في الهند.\nأي سؤال ستسأله أولًا؟\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nقصة توضيحية. الرعاية الطبية تقدّمها مستشفيات مرخّصة.\n\n#العلاج_في_الهند #العراق #السياحة_العلاجية #تبديل_مفصل_الركبة",
+   "yt_tags": [
+    "العلاج في الهند",
+    "السياحة العلاجية",
+    "تكلفة العلاج في الهند",
+    "العراق",
+    "مستشفيات الهند",
+    "Healthbridge International"
+   ]
+  },
+  "bn": {
+   "yt_title": "সস্তা হাসপাতালেই খরচ হলো বেশি! ভারতে চিকিৎসার আগে ৪টি প্রশ্ন #Shorts",
+   "caption": "সস্তা হাসপাতালেই খরচ হলো বেশি। 😳\n\nখরচের হিসাবে রাজি হওয়ার আগে জিজ্ঞেস করুন:\n1️⃣ রুমে কত দিন, আর আইসিইউতে কত দিন?\n2️⃣ ইমপ্ল্যান্টের দাম কি এর মধ্যে আছে?\n3️⃣ ওষুধ আর টেস্ট কি এর মধ্যে আছে?\n4️⃣ বেশি দিন থাকতে হলে কত টাকা লাগবে?\n\nসব উত্তর লিখিতভাবে নিন, তারপর তুলনা করুন।\n\n📤 ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে পাঠান।\nআপনি কোন প্রশ্নটা আগে করতেন?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nকাল্পনিক গল্প। চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।\n\n#ভারতে_চিকিৎসা #বাংলাদেশ #মেডিকেল_ভিসা #ঢাকা",
+   "yt_tags": [
+    "ভারতে চিকিৎসা",
+    "ভারতে চিকিৎসা খরচ",
+    "বাংলাদেশ থেকে ভারতে চিকিৎসা",
+    "হাঁটু প্রতিস্থাপন",
+    "মেডিকেল ভিসা",
+    "Healthbridge International"
+   ]
+  },
+  "ru": {
+   "yt_title": "Дешёвая больница обошлась ДОРОЖЕ! 4 вопроса до лечения в Индии #Shorts",
+   "caption": "Дешёвая больница обошлась дороже. 😳\n\nПрежде чем согласиться на смету, спросите:\n1️⃣ Сколько дней в палате и сколько в реанимации?\n2️⃣ Входит ли в цену имплант?\n3️⃣ Включены ли лекарства и анализы?\n4️⃣ Сколько доплачивать, если остаться дольше?\n\nПопросите ответить письменно и сравните.\n\n📤 Отправьте тому, кто планирует лечение в Индии.\nКакой вопрос вы бы задали первым?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nВымышленная история. Медицинскую помощь оказывают лицензированные больницы.\n\n#лечениевиндии #медицинскийтуризм #Узбекистан #Казахстан",
+   "yt_tags": [
+    "лечение в Индии",
+    "медицинский туризм",
+    "смета на лечение",
+    "замена коленного сустава",
+    "Узбекистан",
+    "Казахстан",
+    "Healthbridge International"
+   ]
+  },
+  "fr": {
+   "yt_title": "L'hôpital le moins cher a coûté PLUS cher ! 4 questions avant l'Inde #Shorts",
+   "caption": "L'hôpital le moins cher a coûté plus cher. 😳\n\nAvant d'accepter un devis, demandez :\n1️⃣ Combien de jours en chambre, et combien en soins intensifs ?\n2️⃣ La prothèse est-elle comprise ?\n3️⃣ Les médicaments et les examens sont-ils compris ?\n4️⃣ Combien paie-t-on si on reste plus longtemps ?\n\nDemandez chaque réponse par écrit, puis comparez.\n\n📤 Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde.\nQuelle question poseriez-vous en premier ?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nHistoire fictive. Les soins sont assurés par des hôpitaux agréés.\n\n#TraitementEnInde #TourismeMedical #Senegal #CoteDIvoire",
+   "yt_tags": [
+    "traitement en Inde",
+    "tourisme médical Inde",
+    "devis hôpital",
+    "prothèse du genou",
+    "Sénégal",
+    "Côte d'Ivoire",
+    "Cameroun",
+    "Healthbridge International"
+   ]
+  }
+ }
+}
