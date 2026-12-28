@@ -168,6 +168,20 @@
     "facebook_carousel": "1459681930563742_122115087753571569",
     "linkedin_carousel": "urn:li:ugcPost:7542796796448677888"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "market": "Africa",
+   "carousel_topic": "cost-transparency: how to read a hospital estimate, 6 lines to check (package vs itemised; days incl. ICU; room type; implants/devices; medicines/tests/consumables; validity) with one written question per line",
+   "carousel_hook": "Don't sign a hospital estimate before checking these 6 lines",
+   "video_a_topic": "POV Papa got 2 estimates: the lower one may cover less; check days/room/implant/medicines; ask both to itemise the same lines; soft how-we-help (itemised estimates from hospitals you choose, free)",
+   "video_a_hook": "Papa got 2 estimates. Which is cheaper?",
+   "video_b_hook": "5-day package. Who pays for day 6?",
+   "published": {
+    "facebook_carousel": "1459681930563742_122115461865571569 (published immediately; scheduling not supported for multi-photo)",
+    "linkedin_carousel": "urn:li:ugcPost:7543159066085289984"
+   },
+   "notes": "no GUIDE CTA today (used 27 Dec); soft how-we-help beat in video A"
   }
  ],
  "followers": [
@@ -248,6 +262,14 @@
   },
   {
    "date": "2026-12-27",
+   "instagram": 13,
+   "facebook": 7,
+   "linkedin": 3,
+   "youtube": null,
+   "note": "YouTube unavailable (Windsor YouTube API quota used up)"
+  },
+  {
+   "date": "2026-12-28",
    "instagram": 13,
    "facebook": 7,
    "linkedin": 3,
