@@ -41,7 +41,7 @@ Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example befo
 `yt_title`: hook first, under 90 characters, then ` #Shorts`. `caption`: hook, 3-5 short useful lines, the "send this" line, one easy question, WhatsApp and website, the disclaimer, 3-5 hashtags in that language for that market. `yt_tags`: 6-10.
 
 ## Posting times (India time), done by the posting task
-Bangla 19:23, Russian 20:23, Arabic 21:23, English 22:23, French 00:23 (after midnight, same story). Facebook Reel and YouTube Short each time. Instagram is posted by the owner from his phone, because Meta restricted automatic posting there on 19-20 Dec 2026.
+Bangla 19:23, Russian 20:23, Arabic 21:23, English 22:23, French 00:23 (after midnight, same story). Facebook Reel and YouTube Short each time. Instagram gets ONE automatic Reel a day (approved by the owner on 28 Dec 2026), in the slot of that weekday's language: Monday Bangla, Tuesday Arabic, Wednesday English, Thursday Russian, Friday French, Saturday Bangla, Sunday Arabic. Never more: Instagram returned limit errors on 19-20 Dec 2026 when several posts and comments a day were sent. After a limit error, pause automatic Instagram posting for 3 days and give the owner the video to post himself.
 
 ## Housekeeping
 Delete `queue/` folders older than 7 days (posted videos stay on Facebook and YouTube). Do not touch `videos/`, `posts/` or `assets/`.
