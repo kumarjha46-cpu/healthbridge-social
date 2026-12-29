@@ -5,13 +5,13 @@ Why: short English text videos (3-28 Dec 2026) averaged 38 views on YouTube and 
 
 ## Files
 - `setup.sh` installs tools, voices and the speech checker (run first).
-- `kit.py` characters (`person`: son, father, mother, guide), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `logo`...), text for all five languages.
-- `engine.py` timeline, word-by-word captions, backgrounds (`bg_room`, `bg_sofa`, `bg_hall`, `bg_studio`, `bg_sky`), `panels` (presenter under a picture panel), `endcard`, icons, sound effects, music, rendering.
+- `kit.py` characters (`person`: son, father, mother, guide, officer), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `logo`, `suitcase`, `tins`, `passport`, `umbrella`, `bird`...), text for all five languages.
+- `engine.py` timeline, word-by-word captions, backgrounds (`bg_room`, `bg_sofa`, `bg_hall`, `bg_studio`, `bg_sky`, `bg_airport`, `bg_cabin`), `panels` (presenter under a picture panel), `endcard`, icons, sound effects, music, rendering.
 - `voice.py` narration with an automatic check of every line.
 - `queue.sh` puts finished videos and captions in `queue/<date>/`.
 - `stories/<date>-<slug>/story.json` words, labels, captions, timing. `scenes.py` the drawings for that story.
 - `ideas.md` story list and what has been used. `results.json` weekly numbers.
-Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example before writing a new one.
+Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example before writing a new one. `stories/2026-12-29-mum-stopped-airport` shows a second presenter layout (screen above a moving belt, `scP`).
 
 ## Making a story
 1. `story.json`: about 16-20 short lines per language (35-46 s of speech, 45-58 s video, never over 85 s). Same number of lines in every language. Write each language naturally, not word for word. Lines spoken by the presenter start at `guide_from`; earlier lines are narration over the story.
@@ -45,3 +45,6 @@ Bangla 19:23, Russian 20:23, Arabic 21:23, English 22:23, French 00:23 (after mi
 
 ## Housekeeping
 Delete `queue/` folders older than 7 days (posted videos stay on Facebook and YouTube). Do not touch `videos/`, `posts/` or `assets/`.
+
+## Known limit
+On 28 Dec 2026 Windsor.ai accepted 1 YouTube upload a day on the current plan (reset at midnight Pacific time) and refused the other languages. Facebook accepted all five.

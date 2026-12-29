@@ -84,6 +84,16 @@ def bg_sky(c):
     grad(c, 0, 0, 0, 1000, [(0, hx('5cbcf0')), (1, hx('d8f3fb'))]); c.paint(); glow(c, 900, 210, 360, hx('fff2b0'), .9); ell(c, 900, 210, 74, 74, hx('ffe07a'))
     for x, y, r, k in ((160, 1180, 420, '8fd3a0'), (840, 1200, 480, '7cc890')): ell(c, x, y, r, 400, hx(k))
     ell(c, 540, 1900, 1100, 960, hx('63b67c')); ell(c, 540, 2000, 1100, 900, hx('57a870'))
+@cached
+def bg_airport(c, sign):
+    grad(c, 0, 0, 0, 1400, [(0, hx('e8f1f7')), (1, hx('cfe0ec'))]); c.paint(); c.save(); c.rectangle(0, 470, W, 640); c.clip(); grad(c, 0, 470, 0, 1110, [(0, hx('6cc3f0')), (.8, hx('e4f6fc'))]); c.paint(); [cloud(c, x, y, s) for x, y, s in ((170, 640, .9), (610, 580, .7), (930, 690, 1.))]; box(c, 0, 1010, W, 110, 0, hx('9fb7a8')); box(c, 0, 1050, W, 80, 0, hx('8797a6')); [box(c, x, 1074, 90, 10, 3, WHITE) for x in range(30, W, 190)]; c.restore()
+    for x in range(0, W+1, 270): box(c, x-9, 470, 18, 650, 0, hx('f6fafc'))
+    box(c, 0, 458, W, 20, 0, hx('f6fafc')); box(c, 0, 1104, W, 26, 0, hx('f6fafc')); box(c, 0, 1130, W, 270, 0, hx('b9cfdf')); grad(c, 0, 1390, 0, 1920, [(0, hx('d9e2ea')), (1, hx('a9b9c8'))]); c.rectangle(0, 1390, W, 530); c.fill(); [line(c, [(540+(x-540)*.8, 1390), (540+(x-540)*2.2, 1920)], 3, (1, 1, 1, .5)) for x in range(-300, 1500, 160)]; [line(c, [(0, y), (W, y)], 3, (1, 1, 1, .5)) for y in (1450, 1540, 1670, 1850)]
+    if sign: w = max(twidth(sign, 44)+150, 330); [line(c, [(540+q*w*.32, 420), (540+q*w*.32, 490)], 8, MUT) for q in (-1, 1)]; box(c, 540-w/2, 484, w, 84, 14, hx('ffd23f')); text(c, sign, 540+(-38 if AR else 38), 526, 44, NAVY); plane(c, 540+(1 if AR else -1)*(w/2-62), 526, .22, -.35)
+@cached
+def bg_cabin(c):
+    grad(c, 0, 0, 0, H, [(0, hx('f4f8fb')), (.7, hx('dbe6ee')), (1, hx('b9c9d6'))]); c.paint(); box(c, -20, 200, W+40, 240, 40, WHITE); box(c, -20, 410, W+40, 34, 12, hx('c6d5e0')); [line(c, [(x, 215), (x, 405)], 5, hx('d5e0e8')) for x in (0, 360, 720, 1080)]; [box(c, x+130, 372, 100, 18, 9, hx('b4c5d2')) for x in (0, 360, 720)]
+    box(c, 0, 1440, W, 480, 0, hx('4d6f8f')); [box(c, 0, y, W, 14, 0, hx('5b7ea0')) for y in range(1470, 1920, 60)]
 def rays(c, x, y, t, k, a=.12, n=14):
     c.save(); c.translate(x, y); c.rotate(t*.18)
     for i in range(n): c.rotate(2*math.pi/n); poly(c, [(0, 0), (1700, -110), (1700, 110)], (*k[:3], a))
@@ -140,10 +150,10 @@ def panels(c, t, PAN, PF, numbered=4):
     c.restore()
 def endcard(c, t):
     """Standard last scene (scene name 'I', last line). Labels: send, send2, disc."""
-    u = t-SC[-1][1]; put(c, bg_studio()); rays(c, 540, 900, t, MARI, .12); dust(c, t, 18, hx('ffd23f'), .8); wv = lambda s: ((120+18*math.sin(t*9+s)), -400)
+    u = t-SC[-1][1]; put(c, bg_studio()); rays(c, 540, 900, t, MARI, .12); dust(c, t, 18, hx('ffd23f'), .8); wv = lambda s: ((168+18*math.sin(t*9+s)), -415)
     PL_ = clamp((t-T[-1]-.5)/1.3)
     if 0 < PL_ < 1: x, y = lerp(540, 900, PL_), 1200-1100*PL_+0*u; c.save(); c.translate(x, y); c.rotate(-1.15+.2*math.sin(PL_*9)); c.scale(1.5, 1.5); poly(c, [(-70, -40), (80, 0), (-70, 40), (-40, 0)], WHITE); poly(c, [(-40, 0), (80, 0), (-70, 40)], hx('a9c9dc')); c.restore()
-    c.save(); c.rectangle(0, 0, W, 1500); c.clip(); e = [back((u-.3-.08*i)/.4, 1.3) for i in range(4)]; person(c, 'father', 185, 1230+(1-e[1])*900, .86, t, 1, hands=((-100, -400+14*math.sin(t*8)), (70, -60)), seed=2); person(c, 'mother', 405, 1240+(1-e[2])*900, .86, t, 1, hands=((-70, -90), (70, -90)), seed=3); person(c, 'son', 630, 1205+(1-e[3])*900, .92, t, 1, hands=((-90, -60), (90, -60)), seed=1); guide(c, 860, 1225+(1-e[0])*900, 1.0, t, ((-120, -50), wv(0)), palm=True, mood=1); c.restore()
+    c.save(); c.rectangle(0, 0, W, 1500); c.clip(); e = [back((u-.3-.08*i)/.4, 1.3) for i in range(4)]; person(c, 'father', 185, 1230+(1-e[1])*900, .86, t, 1, hands=((-150, -405+14*math.sin(t*8)), (70, -60)), seed=2); person(c, 'mother', 405, 1240+(1-e[2])*900, .86, t, 1, hands=((-70, -90), (70, -90)), seed=3); person(c, 'son', 630, 1205+(1-e[3])*900, .92, t, 1, hands=((-90, -60), (90, -60)), seed=1); guide(c, 860, 1225+(1-e[0])*900, 1.0, t, ((-120, -50), wv(0)), palm=True, mood=1); c.restore()
     q = eo((u-.1)/.4); c.save(); c.translate(0, -(1-q)*400); shadow_box(c, 130, 190, 820, 200, 50, 16); box(c, 130, 190, 820, 200, 50, WHITE); logo(c, 214, 222, 136); text(c, 'Healthbridge', 378, 272, 78, NAVY, True, 'l', latin=True); text(c, 'I N T E R N A T I O N A L', 382, 340, 30, MUT, False, 'l', latin=True, maxw=560); c.restore()
     q = back((u-.02)/.32, 1.1); c.save(); c.translate(540, 1470+(1-q)*700); shadow_box(c, -490, -240, 980, 450, 56, 20, .07); box(c, -490, -240, 980, 450, 56, NAVY); text(c, S['send'], 0, -170, 66, hx('ffd23f'), maxw=880); text(c, S['send2'], 0, -84, 56, WHITE, maxw=880); p = 1+.025*math.sin(t*6); c.save(); c.translate(0, 40); c.scale(p, p); box(c, -430, -56, 860, 112, 56, hx('1faf5e')); text(c, 'WhatsApp  +91 87961 77360', 0, 0, 54, WHITE, latin=True, maxw=780); c.restore(); text(c, S['disc'], 0, 150, 32, hx('b9c9d6'), False, maxw=880); c.restore()
 def wipe(c, t):

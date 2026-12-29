@@ -4,8 +4,8 @@ Use the next one marked `next`, then mark it `used <date>` and move `next` down.
 | # | Status | Hook | Useful idea |
 |---|---|---|---|
 | 1 | used 2026-12-28 | The cheaper hospital cost them MORE | 4 questions before accepting an estimate |
-| 2 | next | They flew to India. Mum was stopped at the airport. | Documents: patient AND companion each need the right visa, invitation letter, reports. Check the official e-Visa site |
-| 3 | waiting | Two doctors. Two different answers. | How to get and compare a written second opinion |
+| 2 | used 2026-12-29 | Dad can fly to India. Mum is stopped at the airport. | Documents: patient AND companion each need the right visa, invitation letter, reports. Check the official e-Visa site |
+| 3 | next | Two doctors. Two different answers. | How to get and compare a written second opinion |
 | 4 | waiting | He hid one medicine from the surgeon. | The medicine list: tablets, injections, herbal remedies. Never stop or start one without the doctor |
 | 5 | waiting | The agent promised "100% cure". | 5 warning signs when someone arranges treatment for you |
 | 6 | waiting | Surgery was one day. Going home was not. | Plan recovery days, fit-to-fly advice, flexible tickets |

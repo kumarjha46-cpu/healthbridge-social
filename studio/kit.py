@@ -13,6 +13,10 @@ def lerp(a, b, t): return a+(b-a)*t
 def mix(a, b, t): return tuple(lerp(p, q, t) for p, q in zip(a, b))
 def shade(c, k): return tuple(clamp(v*k) for v in c[:3])+(c[3],)
 
+# a size of exactly 0 stops cairo with an error, so pop-in animations start at a very small size instead
+_scale = C.Context.scale; _nz = lambda v: v if abs(v) > 1e-3 else 1e-3
+def _safe_scale(self, sx, sy=None): _scale(self, _nz(sx), _nz(sx if sy is None else sy))
+C.Context.scale = _safe_scale
 # ---- basics
 def col(c, k): c.set_source_rgba(*k)
 def rr(c, x, y, w, h, r):
@@ -64,6 +68,7 @@ WHO = {
  'father': dict(top='7c93b5', leg='4a4f5e', skin=hx('d39a75'), hair=hx('d9dbe0')),
  'mother': dict(top='b2577a', leg='6d3b55', skin=hx('e3ad88'), hair=hx('2f8f92')),
  'guide':  dict(top='17818f', leg='22304a', skin=hx('dca27c'), hair=hx('33231f')),
+ 'officer': dict(top='4a6fa5', leg='22304a', skin=hx('c98f68'), hair=hx('2a211f')),
 }
 def ik(sx, sy, hx_, hy_, l1, l2, side):
     dx, dy = hx_-sx, hy_-sy; d = clamp(math.hypot(dx, dy), 20, l1+l2-1); a = math.atan2(dy, dx); q = math.acos(clamp((l1*l1+d*d-l2*l2)/(2*l1*d), -1, 1))
@@ -101,6 +106,10 @@ def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0,
         for yy in (-200, -130, -60): ell(c, 0, yy, 6, 6, shade(top, .7))
     elif who == 'father':
         poly(c, [(-34, -314+br), (34, -314+br), (0, -240+br)], hx('f4f1ea')); line(c, [(-40, -314+br), (0, -230+br), (0, 20)], 8, shade(top, .8)); line(c, [(40, -314+br), (0, -230+br)], 8, shade(top, .8))
+    elif who == 'officer':
+        poly(c, [(-40, -314+br), (40, -314+br), (0, -250+br)], WHITE); poly(c, [(-15, -262+br), (15, -262+br), (22, -100), (0, -70), (-22, -100)], NAVY)
+        for q in (-1, 1): box(c, q*78-26, -292+br, 52, 18, 6, NAVY); box(c, q*78-18, -286+br, 36, 5, 2, MARI)
+        box(c, 38, -200+br, 50, 34, 6, MARI)
     # head
     hy = -412+br*1.2+bob; c.save(); c.translate(0, hy+90); c.rotate(tilt+math.sin(t*1.3+seed)*.018); c.translate(0, -90)
     sk = p['skin']; hair = p['hair']
@@ -120,6 +129,9 @@ def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0,
         for q in (-1, 1): ell(c, q*90, 40, 7, 9, MARI)
     if who == 'mother':
         c.move_to(-92, 6); c.curve_to(-104, -100, -50, -126, 0, -126); c.curve_to(50, -126, 104, -100, 92, 6); c.curve_to(80, -60, 48, -78, 0, -80); c.curve_to(-48, -78, -80, -60, -92, 6); c.close_path(); col(c, shade(hair, 1.08)); c.fill()
+    if who == 'officer':
+        for q in (-1, 1): box(c, q*88-11, -44, 22, 52, 9, hair)
+        c.move_to(-98, -52); c.curve_to(-150, -128, -92, -166, 0, -166); c.curve_to(92, -166, 150, -128, 98, -52); c.close_path(); col(c, hx('2b4a7a')); c.fill(); box(c, -100, -76, 200, 30, 8, NAVY); ell(c, 0, -106, 21, 21, MARI); c.move_to(-88, -48); c.curve_to(-60, -78+34, 60, -78+34, 88, -48); c.curve_to(60, -22, -60, -22, -88, -48); c.close_path(); col(c, hx('0d1a2b')); c.fill()
     # face
     bl = (t*.93+seed*.37) % 3.1; cl = 1-.95*max(0, 1-abs(bl-.09)/.09) if shock < .5 else 1
     ew, eh = 19+5*shock, (22+9*shock)*cl
@@ -199,3 +211,33 @@ def hospital(c, x, y, s, k, grow=1., n=4):
     for r in range(n):
         for q in range(3): box(c, -w/2+30+q*74, -h+36+r*86+(60 if r == 0 and False else 0), 46, 48, 7, hx('d9f3fa') if (r+q) % 3 else hx('ffe6a8'))
     box(c, -38, -72, 76, 72, 8, hx('3a5674')); line(c, [(0, -70), (0, 0)], 4, hx('d9f3fa')); box(c, -40, -h-92, 80, 80, 16, WHITE); box(c, -9, -h-80, 18, 56, 4, RED); box(c, -28, -h-61, 56, 18, 4, RED); c.restore()
+
+def suitcase(c, x, y, s, k=RED, rot=0., t=0, bulge=0.):
+    """x,y = bottom centre."""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); line(c, [(-38, -262), (-38, -318), (38, -318), (38, -262)], 13, NAVY); [ell(c, q*66, -8, 15, 15, NAVY) for q in (-1, 1)]
+    c.move_to(-92, -22); c.curve_to(-100-bulge, -110, -100-bulge, -180, -92, -262); c.curve_to(-40, -272-bulge*.4, 40, -272-bulge*.4, 92, -262); c.curve_to(100+bulge, -180, 100+bulge, -110, 92, -22); c.close_path(); col(c, k); c.fill()
+    [line(c, [(i*36, -245), (i*36, -40)], 9, shade(k, .82)) for i in (-1, 0, 1)]; box(c, -78, -160, 34, 44, 6, MARI); c.restore()
+def tins(c, x, y, s, n=4, t=0, wob=0.):
+    """A family's stack of food tins. x,y = bottom centre."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for i in range(n):
+        dx = math.sin(t*4+i*.5)*wob*i; k = (hx('dfe6ec'), hx('ffb15c'), hx('dfe6ec'), hx('7cc7b5'))[i % 4]; yy = -i*58; box(c, dx-78, yy-54, 156, 54, 14, k); box(c, dx-78, yy-54, 156, 13, 6, shade(k, 1.12)); box(c, dx-84, yy-10, 168, 10, 5, shade(k, .78)); box(c, dx-60, yy-34, 22, 14, 5, (1, 1, 1, .6))
+    dx = math.sin(t*4+n*.5)*wob*n; box(c, dx-80, -n*58-14, 160, 24, 12, hx('c2ccd6')); line(c, [(dx-26, -n*58-14), (dx-22, -n*58-40), (dx+22, -n*58-40), (dx+26, -n*58-14)], 10, hx('8b9fb2')); c.restore()
+def passport(c, x, y, s, k=NAVY, label=None, rot=0.):
+    """Closed passport, 300 x 410, centre x,y."""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); shadow_box(c, -150, -205, 300, 410, 24, 14); box(c, -150, -205, 300, 410, 24, k); box(c, -150, -205, 26, 410, 12, shade(k, .75)); g = hx('ffcf5a'); c.set_line_width(8); col(c, g)
+    for rx in (72, 34): c.save(); c.translate(8, -30); c.scale(rx/72, 1); c.new_sub_path(); c.arc(0, 0, 72, 0, 6.2832); c.restore(); c.stroke()
+    line(c, [(-64, -30), (80, -30)], 7, g); line(c, [(-52, -68), (68, -68)], 6, g); line(c, [(-52, 8), (68, 8)], 6, g); label and text(c, label, 8, 118, 46, g, maxw=230); c.restore()
+def umbrella(c, x, y, r, k, q=1., label=None, pole=300, fs=None):
+    """x,y = middle of the canopy's lower edge, q = how far it is open (0..1)."""
+    c.save(); c.translate(x, y); line(c, [(0, -r*.5), (0, pole)], 13, hx('6b4129')); c.new_sub_path(); c.arc_negative(-20, pole, 20, 0, math.pi*-1.0) if False else None; c.new_path(); c.scale(max(q, .06), 1+.25*(1-q)); n = 5; w = 2*r/n
+    line(c, [(0, -r*.62), (0, -r*.62-26)], 12, NAVY); c.move_to(-r, 0); c.curve_to(-r*.92, -r*.86, r*.92, -r*.86, r, 0)
+    for i in range(n): c.curve_to(r-w*(i+.25), -r*.12, r-w*(i+.75), -r*.12, r-w*(i+1), 0)
+    c.close_path(); pth = c.copy_path(); col(c, k); c.fill(); c.save(); c.append_path(pth); c.clip()
+    for i in (-1, 1): c.move_to(0, -r*.7); c.curve_to(i*r*.32, -r*.5, i*r*.55, -r*.2, i*w*1.5, 0); c.line_to(i*w*.5, 0); c.curve_to(i*r*.18, -r*.25, i*r*.08, -r*.5, 0, -r*.7); c.close_path(); col(c, shade(k, .86)); c.fill()
+    c.restore(); label and q > .5 and text(c, label, 0, -r*.33, fs or r*.34, WHITE, maxw=r*1.25, stroke=5, sk=shade(k, .6)); c.restore()
+def bird(c, x, y, s, t, fly=0., d=1, k='7a8fb0'):
+    c.save(); c.translate(x, y); c.scale(s*d, s); k = hx(k); poly(c, [(-40, -4), (-86, -22), (-80, 12)], shade(k, .8)); ell(c, 0, 0, 50, 38, k); ell(c, 10, 12, 34, 22, hx('e9eef5')); ell(c, 40, -30, 27, 26, k); poly(c, [(62, -36), (92, -26), (62, -18)], MARI); ell(c, 47, -35, 9, 9, WHITE); ell(c, 49, -35, 5, 5, NAVY)
+    if fly > .1: a = math.sin(t*22)*.9*fly; c.save(); c.translate(-6, -12); c.rotate(a-.6); ell(c, -10, -34, 20, 44, shade(k, .7)); c.restore()
+    else: ell(c, -10, -2, 30, 18, shade(k, .75), .3); [line(c, [(q, 34), (q, 54)], 5, MARI) for q in (-6, 12)]
+    c.restore()

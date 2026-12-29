@@ -1,0 +1,408 @@
+{
+ "slug": "2026-12-29-mum-stopped-airport",
+ "topic": "Visas and papers to check before booking a flight to India",
+ "guide_from": 7,
+ "no_caption": [
+  0,
+  17
+ ],
+ "no_wipe": [
+  "P"
+ ],
+ "caption_y": {
+  "8": 1092,
+  "9": 1092,
+  "10": 1092,
+  "11": 1092,
+  "12": 1092,
+  "13": 1092,
+  "14": 1092,
+  "7": 1108,
+  "16": 1092
+ },
+ "gaps": [
+  0.3,
+  0.4,
+  0.3,
+  0.55,
+  0.3,
+  0.65,
+  0.5,
+  0.4,
+  0.35,
+  0.45,
+  0.5,
+  0.5,
+  0.5,
+  0.4,
+  0.5,
+  0.4,
+  0.4,
+  1.8
+ ],
+ "scenes": [
+  [
+   "A",
+   0,
+   0
+  ],
+  [
+   "B",
+   2,
+   -0.12
+  ],
+  [
+   "C",
+   3,
+   -0.12
+  ],
+  [
+   "D",
+   4,
+   -0.14
+  ],
+  [
+   "E",
+   6,
+   -0.14
+  ],
+  [
+   "F",
+   7,
+   -0.12
+  ],
+  [
+   "G",
+   8,
+   -0.14
+  ],
+  [
+   "P",
+   9,
+   -0.16
+  ],
+  [
+   "H",
+   15,
+   -0.14
+  ],
+  [
+   "K",
+   16,
+   -0.14
+  ],
+  [
+   "I",
+   17,
+   -0.12
+  ]
+ ],
+ "say": {
+  "ru": {
+   "16": "Хелсбридж помогает с письмом из больницы и шагами по визе."
+  },
+  "ar": {}
+ },
+ "lines": {
+  "en": [
+   "Dad can fly to India. Mum cannot.",
+   "They found out at the airport.",
+   "The hospital was booked. The bags were packed.",
+   "But one visa was missing.",
+   "Everyone thought Dad's visa covered the family.",
+   "It doesn't. It covers only him.",
+   "The plane left. Mum still had the snacks.",
+   "Hold on! Let's go back one month.",
+   "Before you book a flight, check four things.",
+   "One. The hospital letter. Does the name match the passport?",
+   "Two. A medical visa for the patient.",
+   "Three. A separate visa for every person who goes with them.",
+   "Four. Passports valid for at least six months.",
+   "Apply on India's official visa website. The rules depend on your country.",
+   "And don't go to the airport until every visa is granted.",
+   "Now they all fly together. With the snacks.",
+   "Healthbridge helps with the hospital letter, and guides you on the visa steps.",
+   "Send this to someone planning treatment in India."
+  ],
+  "ar": [
+   "الأب يسافر إلى الهند. أما الأم فلا.",
+   "عرفوا ذلك في المطار.",
+   "موعد المستشفى محدد، والحقائب جاهزة.",
+   "لكن تنقصهم تأشيرة.",
+   "ظنوا أن تأشيرة الأب تكفي الجميع.",
+   "لا. إنها له وحده.",
+   "أقلعت الطائرة، وبقي الطعام مع الأم.",
+   "لحظة! لنرجع شهرًا إلى الوراء.",
+   "قبل حجز الطائرة، تأكد من أربعة أشياء.",
+   "أولًا، رسالة المستشفى. هل الاسم مطابق للجواز؟",
+   "ثانيًا، تأشيرة علاج للمريض.",
+   "ثالثًا، تأشيرة منفصلة لكل مرافق.",
+   "رابعًا، جوازات صالحة لستة أشهر على الأقل.",
+   "قدّم الطلب على موقع التأشيرات الهندي الرسمي. فالشروط تختلف حسب البلد.",
+   "ولا تذهب إلى المطار قبل الموافقة على كل تأشيرة.",
+   "الآن يسافرون معًا. ومعهم الطعام.",
+   "هيلث بريدج تساعدك في رسالة المستشفى وخطوات التأشيرة.",
+   "أرسل هذا الفيديو لمن يخطط للعلاج في الهند."
+  ],
+  "bn": [
+   "বাবা ভারতে যেতে পারবেন। মা পারবেন না।",
+   "সেটা জানা গেল বিমানবন্দরে গিয়ে।",
+   "হাসপাতাল ঠিক করা শেষ। ব্যাগও গোছানো।",
+   "কিন্তু একটা ভিসা ছিল না।",
+   "সবাই ভেবেছিল, বাবার ভিসাতেই সবাই যেতে পারবে।",
+   "কিন্তু ওই ভিসা শুধু বাবার।",
+   "প্লেন চলে গেল। খাবার রয়ে গেল মায়ের হাতে।",
+   "দাঁড়ান! এক মাস পেছনে যাই।",
+   "টিকিট কাটার আগে চারটি জিনিস দেখে নিন।",
+   "এক। হাসপাতালের চিঠি। নাম কি পাসপোর্টের সাথে মিলছে?",
+   "দুই। রোগীর জন্য মেডিকেল ভিসা।",
+   "তিন। সাথে যারা যাবেন, প্রত্যেকের আলাদা ভিসা।",
+   "চার। পাসপোর্টের মেয়াদ অন্তত ছয় মাস।",
+   "আবেদন করুন ভারতের সরকারি ভিসা ওয়েবসাইটে। নিয়ম একেক দেশে একেক রকম।",
+   "সব ভিসা পাওয়ার আগে বিমানবন্দরে যাবেন না।",
+   "এবার সবাই একসাথে যাচ্ছে। খাবারও সাথে আছে।",
+   "হাসপাতালের চিঠি আর ভিসার ধাপে হেলথব্রিজ আপনাকে সাহায্য করে।",
+   "ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে ভিডিওটা পাঠান।"
+  ],
+  "ru": [
+   "Папа может лететь в Индию. А мама нет.",
+   "Узнали об этом в аэропорту.",
+   "Больница выбрана. Чемоданы собраны.",
+   "Но одной визы не хватает.",
+   "Все думали, что папиной визы хватит на всех.",
+   "Нет. Она только для него.",
+   "Самолёт улетел. А еда осталась у мамы.",
+   "Стоп! Вернёмся на месяц назад.",
+   "До покупки билетов проверьте четыре вещи.",
+   "Первое. Письмо из больницы. Имя совпадает с паспортом?",
+   "Второе. Медицинская виза для пациента.",
+   "Третье. Отдельная виза для каждого, кто едет с ним.",
+   "Четвёртое. Паспорта должны действовать ещё минимум полгода.",
+   "Подавайте заявление на официальном визовом сайте Индии. Правила у каждой страны свои.",
+   "И не езжайте в аэропорт, пока не одобрят все визы.",
+   "Теперь они летят все вместе. И еда с ними.",
+   "Healthbridge помогает с письмом из больницы и шагами по визе.",
+   "Отправьте это видео тому, кто планирует лечение в Индии."
+  ],
+  "fr": [
+   "Papa peut partir en Inde. Maman, non.",
+   "Ils l'ont appris à l'aéroport.",
+   "L'hôpital était réservé. Les valises étaient prêtes.",
+   "Mais il leur manquait un visa.",
+   "Tout le monde pensait que le visa de papa suffisait pour la famille.",
+   "Non. Il est valable pour lui seul.",
+   "L'avion est parti. Et maman est restée avec le repas.",
+   "Attendez ! On revient un mois en arrière.",
+   "Avant de réserver l'avion, vérifiez quatre choses.",
+   "Un. La lettre de l'hôpital. Le nom est-il le même que sur le passeport ?",
+   "Deux. Un visa médical pour le patient.",
+   "Trois. Un visa séparé pour chaque personne qui l'accompagne.",
+   "Quatre. Des passeports valables encore six mois au moins.",
+   "Faites la demande sur le site officiel des visas de l'Inde. Les règles dépendent de votre pays.",
+   "Et n'allez pas à l'aéroport avant que tous les visas soient accordés.",
+   "Cette fois, ils partent ensemble. Avec le repas.",
+   "Healthbridge vous aide pour la lettre de l'hôpital et vous guide pour le visa.",
+   "Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde."
+  ]
+ },
+ "labels": {
+  "en": {
+   "h1": "Dad can fly.",
+   "h2": "Mum is STOPPED.",
+   "ill": "Illustrative story",
+   "dep": "DEPARTURES",
+   "visa": "VISA",
+   "none": "NO VISA",
+   "snack": "SNACKS",
+   "before": "days before the flight",
+   "four": "Check these 4 first",
+   "letter": "Hospital letter",
+   "passp": "PASSPORT",
+   "mv": "MEDICAL VISA",
+   "own": "1 person = 1 visa",
+   "six": "6 months or more",
+   "off": "OFFICIAL SITE",
+   "country": "Rules differ by country",
+   "wait": "WAITING",
+   "ok": "GRANTED",
+   "s1": "Hospital letter",
+   "s2": "Visa steps",
+   "home": "Home",
+   "send": "Send this to someone",
+   "send2": "planning treatment in India",
+   "disc": "Licensed hospitals provide all medical care."
+  },
+  "ar": {
+   "h1": "الأب يسافر",
+   "h2": "أما الأم فلا!",
+   "ill": "قصة توضيحية",
+   "dep": "المغادرة",
+   "visa": "تأشيرة",
+   "none": "لا توجد تأشيرة",
+   "snack": "الطعام",
+   "before": "يومًا قبل الرحلة",
+   "four": "تأكد من هذه الأربعة",
+   "letter": "رسالة المستشفى",
+   "passp": "جواز سفر",
+   "mv": "تأشيرة علاج",
+   "own": "لكل شخص تأشيرته",
+   "six": "٦ أشهر أو أكثر",
+   "off": "الموقع الرسمي",
+   "country": "الشروط تختلف حسب البلد",
+   "wait": "قيد الانتظار",
+   "ok": "تمت الموافقة",
+   "s1": "رسالة المستشفى",
+   "s2": "خطوات التأشيرة",
+   "home": "البيت",
+   "send": "أرسل هذا الفيديو",
+   "send2": "لمن يخطط للعلاج في الهند",
+   "disc": "الرعاية الطبية تقدّمها مستشفيات مرخّصة."
+  },
+  "bn": {
+   "h1": "বাবা যেতে পারবেন",
+   "h2": "মা পারবেন না!",
+   "ill": "কাল্পনিক গল্প",
+   "dep": "বহির্গমন",
+   "visa": "ভিসা",
+   "none": "ভিসা নেই",
+   "snack": "খাবার",
+   "before": "দিন আগে",
+   "four": "আগে এই ৪টি দেখুন",
+   "letter": "হাসপাতালের চিঠি",
+   "passp": "পাসপোর্ট",
+   "mv": "মেডিকেল ভিসা",
+   "own": "১ জন = ১টি ভিসা",
+   "six": "৬ মাস বা তার বেশি",
+   "off": "সরকারি ওয়েবসাইট",
+   "country": "দেশভেদে নিয়ম আলাদা",
+   "wait": "অপেক্ষা",
+   "ok": "অনুমোদিত",
+   "s1": "হাসপাতালের চিঠি",
+   "s2": "ভিসার ধাপ",
+   "home": "বাড়ি",
+   "send": "এমন কাউকে পাঠান",
+   "send2": "যিনি ভারতে চিকিৎসার কথা ভাবছেন",
+   "disc": "চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।"
+  },
+  "ru": {
+   "h1": "Папа летит в Индию",
+   "h2": "А маму НЕ ПУСТИЛИ",
+   "ill": "Вымышленная история",
+   "dep": "ВЫЛЕТ",
+   "visa": "ВИЗА",
+   "none": "НЕТ ВИЗЫ",
+   "snack": "ЕДА",
+   "before": "дней до вылета",
+   "four": "Сначала эти 4 вещи",
+   "letter": "Письмо больницы",
+   "passp": "ПАСПОРТ",
+   "mv": "МЕДИЦИНСКАЯ|ВИЗА",
+   "own": "1 человек = 1 виза",
+   "six": "6 месяцев и больше",
+   "off": "ОФИЦИАЛЬНЫЙ САЙТ",
+   "country": "Правила зависят от страны",
+   "wait": "ОЖИДАНИЕ",
+   "ok": "ОДОБРЕНА",
+   "s1": "Письмо больницы",
+   "s2": "Шаги по визе",
+   "home": "Дом",
+   "send": "Отправьте тому,",
+   "send2": "кто планирует лечение в Индии",
+   "disc": "Медицинскую помощь оказывают лицензированные больницы."
+  },
+  "fr": {
+   "h1": "Papa peut partir.",
+   "h2": "Maman, NON !",
+   "ill": "Histoire fictive",
+   "dep": "DÉPARTS",
+   "visa": "VISA",
+   "none": "PAS DE VISA",
+   "snack": "REPAS",
+   "before": "jours avant le vol",
+   "four": "D'abord ces 4 choses",
+   "letter": "Lettre de l'hôpital",
+   "passp": "PASSEPORT",
+   "mv": "VISA MÉDICAL",
+   "own": "1 personne = 1 visa",
+   "six": "6 mois ou plus",
+   "off": "SITE OFFICIEL",
+   "country": "Règles selon le pays",
+   "wait": "EN ATTENTE",
+   "ok": "ACCORDÉ",
+   "s1": "Lettre de l'hôpital",
+   "s2": "Étapes du visa",
+   "home": "Maison",
+   "send": "Envoyez ceci à quelqu'un",
+   "send2": "qui prépare un traitement en Inde",
+   "disc": "Les soins sont assurés par des hôpitaux agréés."
+  }
+ },
+ "posts": {
+  "en": {
+   "yt_title": "Dad can fly to India. Mum is STOPPED at the airport #Shorts",
+   "caption": "Dad could fly to India. Mum was stopped at the airport. ✈️😳\n\nEveryone thought Dad's visa covered the family. It covers only him.\n\nBefore you book a flight, check:\n1️⃣ The hospital letter: same name as the passport\n2️⃣ A medical visa for the patient\n3️⃣ A separate visa for every person who goes along\n4️⃣ Passports valid for at least 6 months\n\nApply on India's official visa site: indianvisaonline.gov.in. Rules depend on your country and can change, so check there first.\n\n📤 Send this to someone planning treatment in India.\nWho would travel with you?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nIllustrative story. Licensed hospitals provide all medical care.\n\n#TreatmentInIndia #MedicalVisa #Kenya #Nigeria #HealthbridgeInternational",
+   "yt_tags": [
+    "medical visa India",
+    "treatment in India",
+    "medical attendant visa",
+    "India visa documents",
+    "medical travel",
+    "Kenya",
+    "Nigeria",
+    "Healthbridge International"
+   ]
+  },
+  "ar": {
+   "yt_title": "الأب يسافر إلى الهند والأم توقفت في المطار! ٤ أشياء قبل حجز الطائرة #Shorts",
+   "caption": "الأب استطاع السفر إلى الهند. والأم توقفت في المطار. ✈️😳\n\nظنوا أن تأشيرة الأب تكفي العائلة. لكنها له وحده.\n\nقبل أن تحجز الطائرة، تأكد من:\n1️⃣ رسالة المستشفى: الاسم مطابق لجواز السفر\n2️⃣ تأشيرة علاج للمريض\n3️⃣ تأشيرة منفصلة لكل مرافق\n4️⃣ جوازات سفر صالحة ٦ أشهر على الأقل\n\nالموقع الهندي الرسمي للتأشيرات: indianvisaonline.gov.in\nالشروط تختلف من بلد إلى آخر وقد تتغير، فراجع الموقع أولًا.\n\n📤 أرسل الفيديو لمن يخطط للعلاج في الهند.\nمن سيسافر معك؟\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nقصة توضيحية. الرعاية الطبية تقدّمها مستشفيات مرخّصة.\n\n#العلاج_في_الهند #تأشيرة_الهند #العراق #السياحة_العلاجية",
+   "yt_tags": [
+    "تأشيرة الهند العلاجية",
+    "العلاج في الهند",
+    "تأشيرة مرافق مريض",
+    "السياحة العلاجية",
+    "العراق",
+    "السفر إلى الهند",
+    "Healthbridge International"
+   ]
+  },
+  "bn": {
+   "yt_title": "বাবা যেতে পারবেন, মা পারবেন না! ভারতে চিকিৎসার আগে ৪টি জিনিস #Shorts",
+   "caption": "বাবা ভারতে যেতে পারবেন। মা আটকে গেলেন বিমানবন্দরে। ✈️😳\n\nসবাই ভেবেছিল, বাবার ভিসাতেই সবাই যেতে পারবে। কিন্তু ওই ভিসা শুধু বাবার।\n\nটিকিট কাটার আগে দেখে নিন:\n1️⃣ হাসপাতালের চিঠি: নাম পাসপোর্টের সাথে মিলছে কি না\n2️⃣ রোগীর জন্য মেডিকেল ভিসা\n3️⃣ সাথে যারা যাবেন, প্রত্যেকের আলাদা ভিসা\n4️⃣ পাসপোর্টের মেয়াদ অন্তত ৬ মাস\n\nভারতের সরকারি ভিসা ওয়েবসাইট: indianvisaonline.gov.in\nনিয়ম দেশভেদে আলাদা, বদলাতেও পারে। আগে সেখানে দেখে নিন।\n\n📤 ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে পাঠান।\nআপনার সাথে কে যাবেন?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nকাল্পনিক গল্প। চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।\n\n#ভারতে_চিকিৎসা #মেডিকেল_ভিসা #বাংলাদেশ #ঢাকা",
+   "yt_tags": [
+    "মেডিকেল ভিসা",
+    "ভারতে চিকিৎসা",
+    "ভারতের মেডিকেল ভিসা",
+    "মেডিকেল অ্যাটেনডেন্ট ভিসা",
+    "বাংলাদেশ থেকে ভারতে চিকিৎসা",
+    "Healthbridge International"
+   ]
+  },
+  "ru": {
+   "yt_title": "Папа летит в Индию, а маму НЕ ПУСТИЛИ! 4 вещи до покупки билетов #Shorts",
+   "caption": "Папа может лететь в Индию. А маму остановили в аэропорту. ✈️😳\n\nВсе думали, что папина виза действует на всю семью. Но она только для него.\n\nДо покупки билетов проверьте:\n1️⃣ Письмо из больницы: имя как в паспорте\n2️⃣ Медицинская виза для пациента\n3️⃣ Отдельная виза для каждого, кто едет с ним\n4️⃣ Паспорта действительны ещё минимум 6 месяцев\n\nОфициальный визовый сайт Индии: indianvisaonline.gov.in. Правила зависят от страны и могут измениться, сначала проверьте там.\n\n📤 Отправьте тому, кто планирует лечение в Индии.\nА кто поедет с вами?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nВымышленная история. Медицинскую помощь оказывают лицензированные больницы.\n\n#лечениевиндии #визавиндию #Узбекистан #Казахстан",
+   "yt_tags": [
+    "медицинская виза в Индию",
+    "лечение в Индии",
+    "виза для сопровождающего",
+    "медицинский туризм",
+    "Узбекистан",
+    "Казахстан",
+    "Healthbridge International"
+   ]
+  },
+  "fr": {
+   "yt_title": "Papa peut partir en Inde. Maman est BLOQUÉE à l'aéroport ! #Shorts",
+   "caption": "Papa pouvait partir en Inde. Maman a été arrêtée à l'aéroport. ✈️😳\n\nTout le monde pensait que le visa de papa suffisait. Il est valable pour lui seul.\n\nAvant de réserver l'avion, vérifiez :\n1️⃣ La lettre de l'hôpital : même nom que sur le passeport\n2️⃣ Un visa médical pour le patient\n3️⃣ Un visa séparé pour chaque accompagnant\n4️⃣ Des passeports valables encore 6 mois au moins\n\nSite officiel des visas de l'Inde : indianvisaonline.gov.in. Les règles dépendent de votre pays et peuvent changer, vérifiez-y d'abord.\n\n📤 Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde.\nQui partirait avec vous ?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nHistoire fictive. Les soins sont assurés par des hôpitaux agréés.\n\n#TraitementEnInde #VisaMedical #Senegal #CoteDIvoire",
+   "yt_tags": [
+    "visa médical Inde",
+    "traitement en Inde",
+    "visa accompagnant",
+    "tourisme médical Inde",
+    "Sénégal",
+    "Côte d'Ivoire",
+    "Cameroun",
+    "Healthbridge International"
+   ]
+  }
+ }
+}
