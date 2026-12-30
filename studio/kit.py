@@ -69,6 +69,15 @@ WHO = {
  'mother': dict(top='b2577a', leg='6d3b55', skin=hx('e3ad88'), hair=hx('2f8f92')),
  'guide':  dict(top='17818f', leg='22304a', skin=hx('dca27c'), hair=hx('33231f')),
  'officer': dict(top='4a6fa5', leg='22304a', skin=hx('c98f68'), hair=hx('2a211f')),
+ # 'style' = draw this one with the clothes and hair of another character, in other colours
+ 'doctor':   dict(top='f3f7fa', leg='3d5f7a', skin=hx('c98f68'), hair=hx('3a2620'), inner='2f9fb3'),
+ 'doctor2':  dict(top='f3f7fa', leg='3a4658', skin=hx('dca27c'), hair=hx('23262e'), inner='5b7ee0'),
+ 'doctor3':  dict(top='f3f7fa', leg='3a4658', skin=hx('a8714d'), hair=hx('c9ced6'), inner='b2577a', style='doctor2'),
+ 'homedoc':  dict(top='f3f7fa', leg='3d5f7a', skin=hx('e3ad88'), hair=hx('8c4a2f'), inner='6a9f5b', style='doctor'),
+ 'aunt':     dict(top='5a8f6b', leg='3b5a48', skin=hx('d39a75'), hair=hx('e0913f'), style='mother'),
+ 'aunt2':    dict(top='d98f1f', leg='6d3b55', skin=hx('b97f58'), hair=hx('7a5aa8'), style='mother'),
+ 'uncle':    dict(top='c9694f', leg='34466b', skin=hx('c08a62'), hair=hx('54585f'), style='son'),
+ 'grandpa':  dict(top='6a9f5b', leg='4a4f5e', skin=hx('e0ab86'), hair=hx('eceff2'), style='father'),
 }
 def ik(sx, sy, hx_, hy_, l1, l2, side):
     dx, dy = hx_-sx, hy_-sy; d = clamp(math.hypot(dx, dy), 20, l1+l2-1); a = math.atan2(dy, dx); q = math.acos(clamp((l1*l1+d*d-l2*l2)/(2*l1*d), -1, 1))
@@ -79,9 +88,9 @@ def arm(c, sx, sy, hand, bend, p, shirt, w=54, long=True):
     line(c, [(sx, sy), e], w, shirt); m = (lerp(e[0], h[0], .72), lerp(e[1], h[1], .72))
     line(c, [m, h], w*.62, p['skin']); line(c, [e, m], w*.9, shade(shirt, .93)); ell(c, h[0], h[1], 31, 30, p['skin'])
     a = math.atan2(h[1]-e[1], h[0]-e[0]); return h, a
-def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0, 0), shock=0., seed=0, tilt=0., thumbs=False, palm=False, legs=True, wide=0., point=False):
+def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0, 0), shock=0., seed=0, tilt=0., thumbs=False, palm=False, legs=True, wide=0., point=False, arms=True):
     """x,y = hips. mood -1..1, talk 0..1 mouth opening, hands = ((lx,ly),(rx,ry)) relative to the hips."""
-    p = WHO[who]; top = hx(p['top']); leg = hx(p['leg']); c.save(); c.translate(x, y); c.scale(s, s)
+    p = WHO[who]; who = p.get('style', who); top = hx(p['top']); leg = hx(p['leg']); c.save(); c.translate(x, y); c.scale(s, s)
     br = math.sin(t*2.1+seed)*4; bob = math.sin(t*2.6+seed*1.7)*3+talk*4
     if legs:
         if not sit:
@@ -110,6 +119,11 @@ def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0,
         poly(c, [(-40, -314+br), (40, -314+br), (0, -250+br)], WHITE); poly(c, [(-15, -262+br), (15, -262+br), (22, -100), (0, -70), (-22, -100)], NAVY)
         for q in (-1, 1): box(c, q*78-26, -292+br, 52, 18, 6, NAVY); box(c, q*78-18, -286+br, 36, 5, 2, MARI)
         box(c, 38, -200+br, 50, 34, 6, MARI)
+    elif who in ('doctor', 'doctor2'):
+        inn = hx(p['inner']); poly(c, [(-46, -314+br), (46, -314+br), (18, 26), (-18, 26)], inn); poly(c, [(-26, -316+br), (26, -316+br), (0, -262+br)], shade(p['skin'], .92))
+        for q in (-1, 1): poly(c, [(q*44, -316+br), (q*78, -290+br), (q*42, -150), (q*14, -110)], shade(top, .9)); line(c, [(q*16, -110), (q*20, 24)], 4, shade(top, .8))
+        box(c, 40, -128, 46, 8, 3, shade(top, .78)); box(c, 52, -152, 7, 30, 3, RED); box(c, 65, -146, 7, 24, 3, hx('2f5fb0'))
+        c.move_to(-50, -308+br); c.curve_to(-62, -200, -30, -170, 4, -168+br); c.curve_to(34, -170, 62, -200, 50, -308+br); c.set_line_width(9); c.set_line_cap(C.LINE_CAP_ROUND); col(c, hx('33475e')); c.stroke(); line(c, [(4, -168+br), (4, -128+br)], 8, hx('33475e')); ell(c, 4, -116+br, 19, 19, hx('9fb3c8')); ell(c, 4, -116+br, 10, 10, hx('dfe8ee'))
     # head
     hy = -412+br*1.2+bob; c.save(); c.translate(0, hy+90); c.rotate(tilt+math.sin(t*1.3+seed)*.018); c.translate(0, -90)
     sk = p['skin']; hair = p['hair']
@@ -117,10 +131,15 @@ def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0,
         c.new_path(); c.move_to(-96, -30); c.curve_to(-118, 60, -112, 130, -84, 146); c.curve_to(-40, 160, 40, 160, 84, 146); c.curve_to(112, 130, 118, 60, 96, -30); c.close_path(); col(c, shade(hair, .85)); c.fill()
     if who == 'mother':
         ell(c, 0, 8, 122, 136, hair); c.move_to(-112, 60); c.curve_to(-140, 150, -90, 190, 0, 188); c.curve_to(90, 190, 140, 150, 112, 60); c.close_path(); col(c, hair); c.fill()
+    if who == 'doctor': ell(c, 0, -146, 46, 40, shade(hair, .9)); ell(c, 0, -10, 106, 110, shade(hair, .85))
     for q in (-1, 1): ell(c, q*88, 8, 17, 23, shade(sk, .9))
     c.new_path(); c.move_to(-88, -20); c.curve_to(-92, 60, -56, 106, 0, 108); c.curve_to(56, 106, 92, 60, 88, -20); c.curve_to(88, -92, 48, -108, 0, -108); c.curve_to(-48, -108, -88, -92, -88, -20); c.close_path(); path = c.copy_path(); col(c, sk); c.fill()
+    if who == 'doctor':
+        c.move_to(-94, 4); c.curve_to(-112, -96, -56, -128, 0, -126); c.curve_to(56, -128, 112, -96, 94, 4); c.curve_to(88, -34, 70, -62, 30, -82); c.curve_to(-6, -56, -52, -46, -80, -34); c.curve_to(-90, -20, -92, -8, -94, 4); c.close_path(); col(c, hair); c.fill()
+        for q in (-1, 1): ell(c, q*90, 40, 6, 8, hx('ffcf5a'))
     if who == 'son':
         c.save(); c.append_path(path); c.clip(); c.move_to(-100, 10); c.curve_to(-80, 34, -66, 40, -44, 36); c.curve_to(-20, 24, 20, 24, 44, 36); c.curve_to(66, 40, 80, 34, 100, 10); c.line_to(100, 120); c.line_to(-100, 120); c.close_path(); col(c, mix(hair, sk, .12)); c.fill(); c.restore()
+    if who in ('son', 'doctor2'):
         c.move_to(-94, -4); c.curve_to(-108, -110, -50, -140, 14, -132); c.curve_to(80, -136, 108, -84, 94, -4); c.curve_to(86, -40, 78, -56, 60, -64); c.curve_to(20, -50, -30, -58, -58, -74); c.curve_to(-80, -56, -86, -30, -94, -4); c.close_path(); col(c, hair); c.fill()
     if who == 'father':
         c.move_to(-94, 6); c.curve_to(-112, -90, -70, -124, 0, -124); c.curve_to(70, -124, 112, -90, 94, 6); c.curve_to(84, -40, 74, -70, 40, -78); c.curve_to(10, -84, -10, -84, -40, -78); c.curve_to(-74, -70, -84, -40, -94, 6); c.close_path(); col(c, hair); c.fill()
@@ -157,6 +176,7 @@ def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0,
     if shock > .4:
         for q in (0, 1): u = (t*1.3+q*.5) % 1; ell(c, 92+10*q, -60+u*70, 7, 11, (.45, .78, .95, (1-u)*.9))
     c.restore()
+    if not arms: c.restore(); return (x+lx[0][0]*s, y+lx[0][1]*s), (x+lx[1][0]*s, y+lx[1][1]*s)   # shoulders, for a story that draws its own arms
     h1, a1 = arm(c, *lx[0], hl, -1, p, shade(top, .86)); h2, a2 = arm(c, *lx[1], hr, 1, p, top)
     if thumbs:
         for (h, q) in ((h2, 1),): line(c, [(h[0]-6*q, h[1]-8), (h[0]-8*q, h[1]-44)], 19, p['skin']); [line(c, [(h[0]-8, h[1]-10+i*13), (h[0]+18*q, h[1]-10+i*13)], 13, shade(p['skin'], .95)) for i in range(3)]
@@ -241,3 +261,14 @@ def bird(c, x, y, s, t, fly=0., d=1, k='7a8fb0'):
     if fly > .1: a = math.sin(t*22)*.9*fly; c.save(); c.translate(-6, -12); c.rotate(a-.6); ell(c, -10, -34, 20, 44, shade(k, .7)); c.restore()
     else: ell(c, -10, -2, 30, 18, shade(k, .75), .3); [line(c, [(q, 34), (q, 54)], 5, MARI) for q in (-6, 12)]
     c.restore()
+def bubble(c, x, y, s, k, sc=1., size=56, tail=(0, 90), fg=WHITE, maxw=360, rot=0., pad=34):
+    """Speech bubble. tail = where its tip points, measured from the middle of the bubble."""
+    if sc <= 0: return
+    while twidth(s, size) > maxw and size > 14: size -= 2
+    w = twidth(s, size)+2*pad; h = size*1.75; c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc); shadow_box(c, -w/2, -h/2, w, h, h*.42, 10, .05); a = math.atan2(tail[1], tail[0]); bx, by = math.cos(a)*w*.22, math.sin(a)*h*.2; poly(c, [(bx-math.sin(a)*26, by+math.cos(a)*26), (bx+math.sin(a)*26, by-math.cos(a)*26), tail], k); box(c, -w/2, -h/2, w, h, h*.42, k); text(c, s, 0, 0, size, fg); c.restore()
+def parrot(c, x, y, s, t, talk=0., d=1, flap=0., k='2fae66', look=0.):
+    """x,y = feet. d = 1 looks right, -1 looks left. talk opens the beak, flap lifts the wing."""
+    c.save(); c.translate(x, y); c.scale(s*d, s); k = hx(k); b = math.sin(t*4)*3; poly(c, [(-34, -30), (-74, 86), (-46, 92), (-8, -14)], shade(k, .75)); poly(c, [(-26, -24), (-46, 96), (-24, 92), (2, -10)], hx('2f7fd0')); ell(c, 0, -72+b*.4, 50, 74, k, .12); ell(c, 16, -58+b*.4, 30, 52, hx('ffd23f'), .12)
+    hy = -160+b; [poly(c, [(-8+i*9, hy-34), (-34+i*15, hy-88-6*(i % 2)), (8+i*9, hy-38)], hx(('e23d38', 'ffb15c', 'e23d38')[i])) for i in range(3)]; ell(c, 8, hy, 48, 46, k); ell(c, 24, hy-4, 26, 25, WHITE); ell(c, 28+look*6, hy-4, 12, 12, NAVY); ell(c, 32+look*6, hy-9, 4, 4, WHITE); o = 20*talk
+    c.save(); c.translate(46, hy+2); c.rotate(.03*o); poly(c, [(-8, 6), (28, 10), (4, 26+o*.4)], shade(MARI, .75)); c.restore(); c.save(); c.translate(44, hy-2); c.rotate(-.02*o); c.move_to(-8, -20); c.curve_to(30, -30, 52, -6, 40, 26); c.curve_to(30, 6, 12, 6, -8, 8); c.close_path(); col(c, MARI); c.fill(); c.restore()
+    c.save(); c.translate(-22, -104); c.rotate(1.9*flap*abs(math.sin(t*16))); ell(c, -4, 46, 24, 58, shade(k, .82), .18); ell(c, -8, 66, 13, 34, hx('2f7fd0'), .18); c.restore(); [line(c, [(q, -4), (q, 10)], 8, MARI) for q in (-8, 16)]; c.restore()

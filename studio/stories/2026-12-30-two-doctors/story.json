@@ -1,0 +1,435 @@
+{
+ "slug": "2026-12-30-two-doctors",
+ "topic": "How to get and compare a written second opinion",
+ "guide_from": 6,
+ "no_caption": [
+  0,
+  16
+ ],
+ "no_wipe": [
+  "E"
+ ],
+ "caption_y": {
+  "12": 1300
+ },
+ "gaps": [
+  0.25,
+  0.35,
+  0.3,
+  0.25,
+  0.4,
+  0.45,
+  0.35,
+  0.4,
+  0.3,
+  0.35,
+  0.35,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.35,
+  1.7
+ ],
+ "scenes": [
+  [
+   "A",
+   0,
+   0
+  ],
+  [
+   "B",
+   2,
+   -0.12
+  ],
+  [
+   "C",
+   3,
+   -0.12
+  ],
+  [
+   "D",
+   5,
+   -0.12
+  ],
+  [
+   "E",
+   6,
+   -0.1
+  ],
+  [
+   "F",
+   7,
+   -0.12
+  ],
+  [
+   "G",
+   8,
+   -0.12
+  ],
+  [
+   "J",
+   9,
+   -0.14
+  ],
+  [
+   "L",
+   10,
+   -0.14
+  ],
+  [
+   "M",
+   11,
+   -0.14
+  ],
+  [
+   "N",
+   12,
+   -0.14
+  ],
+  [
+   "O",
+   13,
+   -0.14
+  ],
+  [
+   "H",
+   14,
+   -0.14
+  ],
+  [
+   "K",
+   15,
+   -0.14
+  ],
+  [
+   "I",
+   16,
+   -0.12
+  ]
+ ],
+ "say": {
+  "ru": {
+   "15": "Хелсбридж собирает письменные мнения выбранных вами больниц. Бесплатно."
+  },
+  "ar": {}
+ },
+ "lines": {
+  "en": [
+   "Two doctors. Two different answers.",
+   "One says, operate. The other says, wait.",
+   "Mum trusts the first. Her son, the second.",
+   "The neighbours all know best.",
+   "Even the parrot has an opinion.",
+   "So Dad tosses a coin.",
+   "Stop! Not with a coin.",
+   "Look closer. One doctor saw an old scan. The other, a new one.",
+   "To compare, do four things.",
+   "One. The same file for both. Reports, scans, medicines.",
+   "Two. Get each opinion in writing.",
+   "Three. Ask both the same questions. Why this? What are the risks? What else can we do?",
+   "Four. Still different? Show both to your doctor, or ask a third.",
+   "And ask how long it is safe to wait.",
+   "Now Dad decides with his doctor. And the coin? It bought the tea.",
+   "Healthbridge collects written opinions from hospitals you choose. For free.",
+   "Send this to someone planning treatment in India."
+  ],
+  "ar": [
+   "طبيبان، ورأيان مختلفان.",
+   "الأول يقول، عملية. والثاني يقول، انتظر.",
+   "الأم مع الأول. والابن مع الثاني.",
+   "وكل الجيران صاروا خبراء.",
+   "حتى الببغاء له رأي.",
+   "فقرر الأب أن يرمي قطعة نقود.",
+   "توقف! ليس بقطعة نقود.",
+   "انظر جيدًا. طبيب رأى صورة قديمة. والآخر رأى الجديدة.",
+   "للمقارنة، افعل أربعة أشياء.",
+   "أولًا، الملف نفسه للطبيبين. التقارير، والصور، والأدوية.",
+   "ثانيًا، اطلب كل رأي مكتوبًا.",
+   "ثالثًا، الأسئلة نفسها للاثنين. لماذا هذا؟ ما المخاطر؟ هل يوجد حل آخر؟",
+   "رابعًا، هل بقي الاختلاف؟ اعرضهما على طبيبك، أو اسأل طبيبًا ثالثًا.",
+   "واسأل، كم يمكننا أن ننتظر بأمان؟",
+   "الآن يقرر الأب مع طبيبه. والنقود؟ اشترى بها الشاي.",
+   "هيلث بريدج تجمع آراء مكتوبة من مستشفيات تختارها. مجانًا.",
+   "أرسل هذا الفيديو لمن يخطط للعلاج في الهند."
+  ],
+  "bn": [
+   "দুই ডাক্তার। দুই রকম কথা।",
+   "একজন বললেন, অপারেশন। আরেকজন বললেন, অপেক্ষা।",
+   "মা প্রথমজনের পক্ষে। ছেলে দ্বিতীয়জনের।",
+   "পাড়ার সবাই এখন ডাক্তার।",
+   "টিয়া পাখিও মতামত দিচ্ছে।",
+   "শেষে বাবা টস করতে গেলেন।",
+   "থামুন! টস করে নয়।",
+   "ভালো করে দেখুন। একজন দেখেছেন পুরোনো স্ক্যান। আরেকজন নতুনটা।",
+   "মেলানোর জন্য চারটি কাজ করুন।",
+   "এক। দুজনকেই একই ফাইল দিন। রিপোর্ট, স্ক্যান, ওষুধের তালিকা।",
+   "দুই। প্রত্যেকের মতামত লিখিত নিন।",
+   "তিন। দুজনকেই একই প্রশ্ন করুন। কেন এই চিকিৎসা? ঝুঁকি কী? আর কোনো উপায়?",
+   "চার। তবুও মিলছে না? দুটোই নিজের ডাক্তারকে দেখান, অথবা তৃতীয় মতামত নিন।",
+   "আর জেনে নিন, কত দিন অপেক্ষা নিরাপদ।",
+   "এবার বাবা ডাক্তারের সাথে মিলে সিদ্ধান্ত নিলেন। আর কয়েনটা? তা দিয়ে চা হলো।",
+   "হেলথব্রিজ আপনার পছন্দের হাসপাতাল থেকে লিখিত মতামত এনে দেয়। বিনামূল্যে।",
+   "ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে ভিডিওটা পাঠান।"
+  ],
+  "ru": [
+   "Два врача. Два разных ответа.",
+   "Один говорит, оперировать. Другой, подождать.",
+   "Мама верит первому. Сын верит второму.",
+   "А соседи всё знают лучше.",
+   "Даже у попугая есть мнение.",
+   "И папа решил бросить монетку.",
+   "Стоп! Монетка не поможет.",
+   "Смотрите. Один врач видел старый снимок. А другой видел новый.",
+   "Чтобы сравнить, сделайте четыре вещи.",
+   "Первое. Обоим одни и те же документы. Заключения, снимки, лекарства.",
+   "Второе. Каждое мнение письменно.",
+   "Третье. Обоим одинаковые вопросы. Почему так? Какие риски? Что ещё можно?",
+   "Четвёртое. Ответы разные? Покажите их своему врачу или спросите третьего.",
+   "И узнайте, сколько можно безопасно ждать.",
+   "Теперь папа решает вместе с врачом. А монетка? На неё купили чай.",
+   "Healthbridge собирает письменные мнения выбранных вами больниц. Бесплатно.",
+   "Отправьте это видео тому, кто планирует лечение в Индии."
+  ],
+  "fr": [
+   "Deux médecins. Deux réponses différentes.",
+   "L'un dit, il faut opérer. L'autre dit, attendez.",
+   "Maman croit le premier. Son fils, le second.",
+   "Et tous les voisins ont leur avis.",
+   "Même le perroquet s'en mêle.",
+   "Alors papa lance une pièce.",
+   "Stop ! Pas avec une pièce.",
+   "Regardez bien. L'un a vu un ancien scanner. L'autre, un nouveau.",
+   "Pour comparer, faites quatre choses.",
+   "Un. Le même dossier pour les deux. Comptes rendus, images, médicaments.",
+   "Deux. Chaque avis par écrit.",
+   "Trois. Les mêmes questions aux deux. Pourquoi ce choix ? Quels sont les risques ? Que peut-on faire d'autre ?",
+   "Quatre. Toujours différent ? Montrez les deux à votre médecin, ou demandez un troisième avis.",
+   "Et demandez combien de temps on peut attendre sans danger.",
+   "Maintenant, papa décide avec son médecin. Et la pièce ? Elle a payé le thé.",
+   "Healthbridge réunit les avis écrits des hôpitaux que vous choisissez. Gratuitement.",
+   "Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde."
+  ]
+ },
+ "labels": {
+  "en": {
+   "h1": "Two doctors.",
+   "h2": "Two DIFFERENT answers!",
+   "op": "OPERATE",
+   "wt": "WAIT",
+   "old": "OLD SCAN",
+   "new": "NEW SCAN",
+   "four": "4 steps to compare",
+   "st1": "SAME FILE",
+   "st2": "IN WRITING",
+   "st3": "SAME QUESTIONS",
+   "st4": "STILL DIFFERENT?",
+   "rep": "Reports",
+   "scan": "Scans",
+   "med": "Medicines",
+   "q1": "Why this?",
+   "q2": "What are the risks?",
+   "q3": "What else can we do?",
+   "yd": "Your doctor",
+   "third": "Third opinion",
+   "safe": "Safe to wait?",
+   "urg": "Urgent? Don't delay!",
+   "tea": "TEA",
+   "opin": "Written opinion",
+   "free": "FREE",
+   "ill": "Illustrative story",
+   "send": "Send this to someone",
+   "send2": "planning treatment in India",
+   "disc": "Licensed hospitals provide all medical care."
+  },
+  "ar": {
+   "h1": "طبيبان",
+   "h2": "ورأيان مختلفان!",
+   "op": "عملية",
+   "wt": "انتظر",
+   "old": "صورة قديمة",
+   "new": "صورة جديدة",
+   "four": "٤ خطوات للمقارنة",
+   "st1": "الملف نفسه",
+   "st2": "رأي مكتوب",
+   "st3": "الأسئلة نفسها",
+   "st4": "هل بقي الاختلاف؟",
+   "rep": "التقارير",
+   "scan": "الصور",
+   "med": "الأدوية",
+   "q1": "لماذا هذا؟",
+   "q2": "ما المخاطر؟",
+   "q3": "هل يوجد حل آخر؟",
+   "yd": "طبيبك",
+   "third": "رأي ثالث",
+   "safe": "كم ننتظر بأمان؟",
+   "urg": "حالة عاجلة؟ لا تتأخر!",
+   "tea": "شاي",
+   "opin": "رأي مكتوب",
+   "free": "مجانًا",
+   "ill": "قصة توضيحية",
+   "send": "أرسل هذا الفيديو",
+   "send2": "لمن يخطط للعلاج في الهند",
+   "disc": "الرعاية الطبية تقدّمها مستشفيات مرخّصة."
+  },
+  "bn": {
+   "h1": "দুই ডাক্তার",
+   "h2": "দুই রকম কথা!",
+   "op": "অপারেশন",
+   "wt": "অপেক্ষা",
+   "old": "পুরোনো স্ক্যান",
+   "new": "নতুন স্ক্যান",
+   "four": "৪টি কাজ করুন",
+   "st1": "একই ফাইল",
+   "st2": "লিখিত মতামত",
+   "st3": "একই প্রশ্ন",
+   "st4": "তবুও মিলছে না?",
+   "rep": "রিপোর্ট",
+   "scan": "স্ক্যান",
+   "med": "ওষুধের তালিকা",
+   "q1": "কেন এই চিকিৎসা?",
+   "q2": "ঝুঁকি কী?",
+   "q3": "আর কোনো উপায় আছে?",
+   "yd": "আপনার ডাক্তার",
+   "third": "তৃতীয় মতামত",
+   "safe": "কত দিন নিরাপদ?",
+   "urg": "জরুরি হলে দেরি নয়!",
+   "tea": "চা",
+   "opin": "লিখিত মতামত",
+   "free": "বিনামূল্যে",
+   "ill": "কাল্পনিক গল্প",
+   "send": "এমন কাউকে পাঠান",
+   "send2": "যিনি ভারতে চিকিৎসার কথা ভাবছেন",
+   "disc": "চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।"
+  },
+  "ru": {
+   "h1": "Два врача.",
+   "h2": "Два РАЗНЫХ ответа!",
+   "op": "ОПЕРАЦИЯ",
+   "wt": "ПОДОЖДАТЬ",
+   "old": "СТАРЫЙ СНИМОК",
+   "new": "НОВЫЙ СНИМОК",
+   "four": "4 шага для сравнения",
+   "st1": "ТЕ ЖЕ ДОКУМЕНТЫ",
+   "st2": "ПИСЬМЕННО",
+   "st3": "ТЕ ЖЕ ВОПРОСЫ",
+   "st4": "ВСЁ ЕЩЁ РАЗНЫЕ?",
+   "rep": "Заключения",
+   "scan": "Снимки",
+   "med": "Лекарства",
+   "q1": "Почему так?",
+   "q2": "Какие риски?",
+   "q3": "Что ещё можно?",
+   "yd": "Ваш врач",
+   "third": "Третье мнение",
+   "safe": "Сколько можно ждать?",
+   "urg": "Срочно? Не откладывайте!",
+   "tea": "ЧАЙ",
+   "opin": "Мнение врача",
+   "free": "БЕСПЛАТНО",
+   "ill": "Вымышленная история",
+   "send": "Отправьте тому,",
+   "send2": "кто планирует лечение в Индии",
+   "disc": "Медицинскую помощь оказывают лицензированные больницы."
+  },
+  "fr": {
+   "h1": "Deux médecins.",
+   "h2": "Deux réponses !",
+   "op": "OPÉRER",
+   "wt": "ATTENDRE",
+   "old": "ANCIEN SCANNER",
+   "new": "NOUVEAU SCANNER",
+   "four": "4 étapes pour comparer",
+   "st1": "LE MÊME DOSSIER",
+   "st2": "PAR ÉCRIT",
+   "st3": "LES MÊMES QUESTIONS",
+   "st4": "TOUJOURS DIFFÉRENT ?",
+   "rep": "Comptes rendus",
+   "scan": "Images",
+   "med": "Médicaments",
+   "q1": "Pourquoi ce choix ?",
+   "q2": "Quels sont les risques ?",
+   "q3": "Que faire d'autre ?",
+   "yd": "Votre médecin",
+   "third": "Troisième avis",
+   "safe": "Attendre sans danger ?",
+   "urg": "Urgent ? N'attendez pas !",
+   "tea": "THÉ",
+   "opin": "Avis écrit",
+   "free": "GRATUIT",
+   "ill": "Histoire fictive",
+   "send": "Envoyez ceci à quelqu'un",
+   "send2": "qui prépare un traitement en Inde",
+   "disc": "Les soins sont assurés par des hôpitaux agréés."
+  }
+ },
+ "posts": {
+  "en": {
+   "yt_title": "Two doctors. Two DIFFERENT answers. So Dad tossed a coin #Shorts",
+   "caption": "Two doctors. Two different answers. So Dad tossed a coin. 🪙😳\n\nOne doctor had seen an old scan. The other had seen a new one.\n\nTo compare two opinions:\n1️⃣ Send both doctors the same file: reports, scans, medicine list\n2️⃣ Ask for each opinion in writing\n3️⃣ Ask both: why this treatment, what are the risks, what else can we do?\n4️⃣ Still different? Show your doctor both answers, or ask a third\n\nAlways ask how long it is safe to wait. If it is urgent, don't delay care.\n\n📤 Send this to someone planning treatment in India.\nHas your family ever had two different answers?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nIllustrative story. General information, not medical advice. Licensed hospitals provide all medical care.\n\n#SecondOpinion #TreatmentInIndia #Kenya #Nigeria #HealthbridgeInternational",
+   "yt_tags": [
+    "second opinion",
+    "second medical opinion",
+    "treatment in India",
+    "two doctors different opinions",
+    "medical travel",
+    "Kenya",
+    "Nigeria",
+    "Healthbridge International"
+   ]
+  },
+  "ar": {
+   "yt_title": "طبيبان ورأيان مختلفان! فرمى الأب قطعة نقود. كيف تقارن بين رأيين؟ #Shorts",
+   "caption": "طبيبان، ورأيان مختلفان. فقرر الأب أن يرمي قطعة نقود. 🪙😳\n\nطبيب رأى صورة قديمة، والآخر رأى صورة جديدة.\n\nلتقارن بين رأيين:\n1️⃣ أرسل الملف نفسه إلى الطبيبين: التقارير والصور وقائمة الأدوية\n2️⃣ اطلب كل رأي مكتوبًا\n3️⃣ اسأل الاثنين: لماذا هذا العلاج؟ ما المخاطر؟ هل يوجد حل آخر؟\n4️⃣ هل بقي الاختلاف؟ اعرض الرأيين على طبيبك، أو اسأل طبيبًا ثالثًا\n\nواسأل دائمًا: كم يمكننا أن ننتظر بأمان؟ إذا كانت الحالة عاجلة، فلا تؤخر العلاج.\n\n📤 أرسل الفيديو لمن يخطط للعلاج في الهند.\nهل سمعت عائلتك رأيين مختلفين من قبل؟\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nقصة توضيحية. معلومات عامة وليست نصيحة طبية. الرعاية الطبية تقدّمها مستشفيات مرخّصة.\n\n#رأي_طبي_ثان #العلاج_في_الهند #العراق #السياحة_العلاجية",
+   "yt_tags": [
+    "رأي طبي ثان",
+    "العلاج في الهند",
+    "استشارة طبية ثانية",
+    "السياحة العلاجية",
+    "العراق",
+    "المستشفيات في الهند",
+    "Healthbridge International"
+   ]
+  },
+  "bn": {
+   "yt_title": "দুই ডাক্তার, দুই রকম কথা! শেষে বাবা টস করতে গেলেন #Shorts",
+   "caption": "দুই ডাক্তার। দুই রকম কথা। শেষে বাবা টস করতে গেলেন। 🪙😳\n\nএকজন দেখেছেন পুরোনো স্ক্যান, আরেকজন নতুনটা।\n\nদুটি মতামত মেলাতে:\n1️⃣ দুই ডাক্তারকেই একই ফাইল পাঠান: রিপোর্ট, স্ক্যান, ওষুধের তালিকা\n2️⃣ প্রত্যেকের মতামত লিখিতভাবে নিন\n3️⃣ দুজনকেই জিজ্ঞেস করুন: কেন এই চিকিৎসা? ঝুঁকি কী? আর কোনো উপায় আছে?\n4️⃣ তবুও মিলছে না? দুটি মতামতই আপনার ডাক্তারকে দেখান, অথবা তৃতীয় একজনকে জিজ্ঞেস করুন\n\nকত দিন অপেক্ষা করা নিরাপদ, সেটাও জেনে নিন। জরুরি হলে চিকিৎসায় দেরি করবেন না।\n\n📤 ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে পাঠান।\nআপনার পরিবারে কি কখনও দুই ডাক্তার দুই রকম বলেছেন?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nকাল্পনিক গল্প। সাধারণ তথ্য, চিকিৎসা পরামর্শ নয়। চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।\n\n#ভারতে_চিকিৎসা #সেকেন্ড_অপিনিয়ন #বাংলাদেশ #ঢাকা",
+   "yt_tags": [
+    "সেকেন্ড অপিনিয়ন",
+    "ভারতে চিকিৎসা",
+    "দ্বিতীয় মতামত",
+    "বাংলাদেশ থেকে ভারতে চিকিৎসা",
+    "ভারতের হাসপাতাল",
+    "ডাক্তারের পরামর্শ",
+    "Healthbridge International"
+   ]
+  },
+  "ru": {
+   "yt_title": "Два врача, два РАЗНЫХ ответа! И папа бросил монетку #Shorts",
+   "caption": "Два врача. Два разных ответа. И папа решил бросить монетку. 🪙😳\n\nОдин врач видел старый снимок, а другой видел новый.\n\nЧтобы сравнить два мнения:\n1️⃣ Отправьте обоим врачам одни и те же документы: заключения, снимки, список лекарств\n2️⃣ Попросите каждое мнение письменно\n3️⃣ Спросите обоих: почему это лечение, какие риски, есть ли другой вариант?\n4️⃣ Ответы всё ещё разные? Покажите оба мнения своему врачу или спросите третьего\n\nОбязательно узнайте, сколько можно безопасно ждать. Если случай срочный, не откладывайте лечение.\n\n📤 Отправьте тому, кто планирует лечение в Индии.\nА вам врачи говорили разное?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nВымышленная история. Общая информация, не медицинский совет. Медицинскую помощь оказывают лицензированные больницы.\n\n#второемнение #лечениевиндии #Узбекистан #Казахстан",
+   "yt_tags": [
+    "второе мнение врача",
+    "лечение в Индии",
+    "второе медицинское мнение",
+    "медицинский туризм",
+    "Узбекистан",
+    "Казахстан",
+    "Healthbridge International"
+   ]
+  },
+  "fr": {
+   "yt_title": "Deux médecins, deux réponses DIFFÉRENTES ! Alors papa lance une pièce #Shorts",
+   "caption": "Deux médecins. Deux réponses différentes. Alors papa lance une pièce. 🪙😳\n\nUn médecin avait vu un ancien scanner. L'autre, un nouveau.\n\nPour comparer deux avis :\n1️⃣ Envoyez le même dossier aux deux médecins : comptes rendus, images, liste des médicaments\n2️⃣ Demandez chaque avis par écrit\n3️⃣ Demandez aux deux : pourquoi ce traitement, quels sont les risques, y a-t-il une autre solution ?\n4️⃣ Toujours deux réponses ? Montrez les deux avis à votre médecin, ou demandez-en un troisième\n\nDemandez toujours combien de temps on peut attendre sans danger. En cas d'urgence, ne retardez pas les soins.\n\n📤 Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde.\nVotre famille a-t-elle déjà reçu deux réponses différentes ?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nHistoire fictive. Informations générales, pas un avis médical. Les soins sont assurés par des hôpitaux agréés.\n\n#DeuxiemeAvis #TraitementEnInde #Senegal #CoteDIvoire",
+   "yt_tags": [
+    "deuxième avis médical",
+    "second avis médical",
+    "traitement en Inde",
+    "tourisme médical Inde",
+    "Sénégal",
+    "Côte d'Ivoire",
+    "Cameroun",
+    "Healthbridge International"
+   ]
+  }
+ }
+}

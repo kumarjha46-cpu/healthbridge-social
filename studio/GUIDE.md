@@ -5,13 +5,13 @@ Why: short English text videos (3-28 Dec 2026) averaged 38 views on YouTube and 
 
 ## Files
 - `setup.sh` installs tools, voices and the speech checker (run first).
-- `kit.py` characters (`person`: son, father, mother, guide, officer), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `logo`, `suitcase`, `tins`, `passport`, `umbrella`, `bird`...), text for all five languages.
+- `kit.py` characters (`person`: son, father, mother, guide, officer, doctor, doctor2, doctor3, homedoc, aunt, aunt2, uncle, grandpa), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `bubble` (speech), `logo`, `suitcase`, `tins`, `passport`, `umbrella`, `bird`, `parrot`...), text for all five languages.
 - `engine.py` timeline, word-by-word captions, backgrounds (`bg_room`, `bg_sofa`, `bg_hall`, `bg_studio`, `bg_sky`, `bg_airport`, `bg_cabin`), `panels` (presenter under a picture panel), `endcard`, icons, sound effects, music, rendering.
 - `voice.py` narration with an automatic check of every line.
 - `queue.sh` puts finished videos and captions in `queue/<date>/`.
 - `stories/<date>-<slug>/story.json` words, labels, captions, timing. `scenes.py` the drawings for that story.
 - `ideas.md` story list and what has been used. `results.json` weekly numbers.
-Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example before writing a new one. `stories/2026-12-29-mum-stopped-airport` shows a second presenter layout (screen above a moving belt, `scP`).
+Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example before writing a new one. `stories/2026-12-29-mum-stopped-airport` shows a second presenter layout (screen above a moving belt, `scP`). `stories/2026-12-30-two-doctors` has no fixed presenter layout: every step is its own scene (copier, butterfly net, quiz show, video call), with `header()` for the numbered title and `sent(i)` for the start time of each sentence inside a line.
 
 ## Making a story
 1. `story.json`: about 16-20 short lines per language (35-46 s of speech, 45-58 s video, never over 85 s). Same number of lines in every language. Write each language naturally, not word for word. Lines spoken by the presenter start at `guide_from`; earlier lines are narration over the story.
@@ -41,7 +41,8 @@ Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example befo
 `yt_title`: hook first, under 90 characters, then ` #Shorts`. `caption`: hook, 3-5 short useful lines, the "send this" line, one easy question, WhatsApp and website, the disclaimer, 3-5 hashtags in that language for that market. `yt_tags`: 6-10.
 
 ## Posting times (India time), done by the posting task
-Bangla 19:23, Russian 20:23, Arabic 21:23, English 22:23, French 00:23 (after midnight, same story). Facebook Reel and YouTube Short each time. Instagram gets ONE automatic Reel a day (approved by the owner on 28 Dec 2026), in the slot of that weekday's language: Monday Bangla, Tuesday Arabic, Wednesday English, Thursday Russian, Friday French, Saturday Bangla, Sunday Arabic. Never more: Instagram returned limit errors on 19-20 Dec 2026 when several posts and comments a day were sent. After a limit error, pause automatic Instagram posting for 3 days and give the owner the video to post himself.
+Facebook Reels only: Bangla 19:23, Russian 20:23, Arabic 21:23, English 22:23, French 00:23 (after midnight, same story).
+YouTube and Instagram are NOT automatic. On 29 Dec 2026 the owner said he uploads to both himself, from the five videos and captions sent to him every morning, and that nothing is to be uploaded to Instagram automatically. So the morning task sends him all five videos plus, for each language, the YouTube title and the caption, ready to copy.
 
 ## Housekeeping
 Delete `queue/` folders older than 7 days (posted videos stay on Facebook and YouTube). Do not touch `videos/`, `posts/` or `assets/`.

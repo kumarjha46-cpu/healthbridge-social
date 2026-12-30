@@ -5,8 +5,8 @@ Use the next one marked `next`, then mark it `used <date>` and move `next` down.
 |---|---|---|---|
 | 1 | used 2026-12-28 | The cheaper hospital cost them MORE | 4 questions before accepting an estimate |
 | 2 | used 2026-12-29 | Dad can fly to India. Mum is stopped at the airport. | Documents: patient AND companion each need the right visa, invitation letter, reports. Check the official e-Visa site |
-| 3 | next | Two doctors. Two different answers. | How to get and compare a written second opinion |
-| 4 | waiting | He hid one medicine from the surgeon. | The medicine list: tablets, injections, herbal remedies. Never stop or start one without the doctor |
+| 3 | used 2026-12-30 | Two doctors. Two different answers. | How to get and compare a written second opinion |
+| 4 | next | He hid one medicine from the surgeon. | The medicine list: tablets, injections, herbal remedies. Never stop or start one without the doctor |
 | 5 | waiting | The agent promised "100% cure". | 5 warning signs when someone arranges treatment for you |
 | 6 | waiting | Surgery was one day. Going home was not. | Plan recovery days, fit-to-fly advice, flexible tickets |
 | 7 | waiting | The hotel had no lift. After knee surgery. | Choosing a stay near the hospital: lift, bathroom, food, distance |
@@ -17,3 +17,4 @@ Use the next one marked `next`, then mark it `used <date>` and move `next` down.
 | 12 | waiting | The card was declined at the hospital. | Ways to pay, deposit, receipts, bank limits: what to ask before flying |
 | 13 | waiting | Home again. Then the wound turned red. | Discharge summary, warning signs to ask about, who to call |
 | 14 | waiting | This badge on the wall: does it matter? | Hospital accreditation: what it means and how to check it |
+| 15 | waiting | Everyone called the hospital. Nobody got an answer. | One family contact person: one number, fixed update times, one shared note of what the doctor said |
