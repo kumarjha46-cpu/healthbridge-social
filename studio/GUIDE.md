@@ -5,18 +5,18 @@ Why: short English text videos (3-28 Dec 2026) averaged 38 views on YouTube and 
 
 ## Files
 - `setup.sh` installs tools, voices and the speech checker (run first).
-- `kit.py` characters (`person`: son, father, mother, guide, officer, doctor, doctor2, doctor3, homedoc, aunt, aunt2, uncle, grandpa), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `bubble` (speech), `logo`, `suitcase`, `tins`, `passport`, `umbrella`, `bird`, `parrot`...), text for all five languages.
+- `kit.py` characters (`person`: son, father, mother, guide, officer, doctor, doctor2, doctor3, surgeon (theatre cap), homedoc, aunt, aunt2, uncle, grandpa), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `bubble` (speech), `logo`, `suitcase`, `tins`, `passport`, `umbrella`, `bird`, `parrot`...), text for all five languages.
 - `engine.py` timeline, word-by-word captions, backgrounds (`bg_room`, `bg_sofa`, `bg_hall`, `bg_studio`, `bg_sky`, `bg_airport`, `bg_cabin`), `panels` (presenter under a picture panel), `endcard`, icons, sound effects, music, rendering.
 - `voice.py` narration with an automatic check of every line.
 - `queue.sh` puts finished videos and captions in `queue/<date>/`.
 - `stories/<date>-<slug>/story.json` words, labels, captions, timing. `scenes.py` the drawings for that story.
 - `ideas.md` story list and what has been used. `results.json` weekly numbers.
-Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example before writing a new one. `stories/2026-12-29-mum-stopped-airport` shows a second presenter layout (screen above a moving belt, `scP`). `stories/2026-12-30-two-doctors` has no fixed presenter layout: every step is its own scene (copier, butterfly net, quiz show, video call), with `header()` for the numbered title and `sent(i)` for the start time of each sentence inside a line.
+Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example before writing a new one. `stories/2026-12-29-mum-stopped-airport` shows a second presenter layout (screen above a moving belt, `scP`). `stories/2026-12-30-two-doctors` has no fixed presenter layout: every step is its own scene (copier, butterfly net, quiz show, video call), with `header()` for the numbered title and `sent(i)` for the start time of each sentence inside a line. `stories/2026-12-31-hidden-jar` does the same with things that have faces: `jar()` and `med()` (tablets, drops, inhaler, injection, vitamins, painkillers, herbs), `eyes()` to give any prop a face, and `bits(i)` for the start of every part between commas, so each item lands on its own word.
 
 ## Making a story
 1. `story.json`: about 16-20 short lines per language (35-46 s of speech, 45-58 s video, never over 85 s). Same number of lines in every language. Write each language naturally, not word for word. Lines spoken by the presenter start at `guide_from`; earlier lines are narration over the story.
 2. `scenes.py`: draw NEW scenes for the new story. Reuse characters, props and backgrounds, but not the same scene sequence as an earlier story. Times come from `T[i]`, `E[i]` (start and end of line i) and `SC`, never fixed seconds, because each language has a different length. Text on screen comes from `S['...']` labels, and numbers from `num()`; `LATD` is True where Latin digits are used. Arabic runs right to left: mirror text positions with `AR`.
-3. `python3 voice.py stories/<slug> all`. Fix any line marked CHECK: reword it, or give a phonetic spelling under `say`. A short Bangla line may read as CHECK while what was heard is the same sounds in another script; that is fine.
+3. `python3 voice.py stories/<slug> all`. If a language runs long, shorten its lines first; `"speed": {"bn": 1.18}` in `story.json` also speaks that language a little faster. Fix any line marked CHECK: reword it, or give a phonetic spelling under `say`. A short Bangla line may read as CHECK while what was heard is the same sounds in another script; that is fine.
 4. `python3 engine.py stories/<slug> <lang> still` for all five languages. LOOK at every contact sheet: no text cut off, overlapping or running outside its box, no missing letters, faces not covered, arms natural, first frame already shows the full hook.
 5. `python3 engine.py stories/<slug> <lang> render` for all five (about 35 s each), then look at a few frames of the finished files.
 6. `./queue.sh stories/<slug> <date>`, commit, push, and check that each `video_url` answers 200.
@@ -24,6 +24,7 @@ Read the first story (`stories/2026-12-28-cheaper-hospital`) as the example befo
 ## What makes people stay
 - First frame: the whole hook, readable, with a character and a conflict already on screen. The first line says it out loud.
 - A story with a turn: a family makes a choice, something goes wrong, the presenter stops it, the fix is shown, the family is fine.
+- What worked so far (first day of numbers only): "Two doctors" (30 Dec), where every step was its own scene with a joke and the parrot, was watched 5.0 s on average on Facebook, against 2.9 s and 3.0 s for the first two stories, and its Russian version had the most views of that week on YouTube and Instagram. Prefer scenes over a presenter under a picture panel.
 - Something new to look at every 2-3 seconds: a new prop, expression, move or scene. Jokes in the drawing are welcome. Never plain text on a dark background.
 - One useful idea per video. The advice comes before the brand. The brand is only in the last 10 seconds.
 - Ends with "Send this to someone planning treatment in India".

@@ -1,0 +1,473 @@
+{
+ "slug": "2026-12-31-hidden-jar",
+ "topic": "The full medicine list before surgery: tablets, injections, herbs, vitamins, allergies",
+ "guide_from": 6,
+ "no_caption": [
+  0,
+  16
+ ],
+ "no_wipe": [],
+ "caption_y": {},
+ "gaps": [
+  0.25,
+  0.4,
+  0.3,
+  0.35,
+  0.3,
+  0.45,
+  0.35,
+  0.4,
+  0.35,
+  0.35,
+  0.35,
+  0.4,
+  0.4,
+  0.4,
+  0.4,
+  0.35,
+  1.7
+ ],
+ "scenes": [
+  [
+   "A",
+   0,
+   0
+  ],
+  [
+   "B",
+   2,
+   -0.12
+  ],
+  [
+   "C",
+   3,
+   -0.12
+  ],
+  [
+   "D",
+   4,
+   -0.12
+  ],
+  [
+   "E",
+   5,
+   -0.12
+  ],
+  [
+   "F",
+   6,
+   -0.1
+  ],
+  [
+   "G",
+   7,
+   -0.12
+  ],
+  [
+   "P",
+   8,
+   -0.12
+  ],
+  [
+   "J",
+   9,
+   -0.14
+  ],
+  [
+   "L",
+   10,
+   -0.14
+  ],
+  [
+   "M",
+   11,
+   -0.14
+  ],
+  [
+   "N",
+   12,
+   -0.14
+  ],
+  [
+   "O",
+   13,
+   -0.14
+  ],
+  [
+   "H",
+   14,
+   -0.14
+  ],
+  [
+   "K",
+   15,
+   -0.14
+  ],
+  [
+   "I",
+   16,
+   -0.12
+  ]
+ ],
+ "speed": {
+  "ar": 1.17,
+  "bn": 1.18,
+  "ru": 1.08,
+  "fr": 1.08
+ },
+ "say": {
+  "ru": {
+   "15": "Хелсбридж собирает письменные мнения выбранных вами больниц. Бесплатно."
+  },
+  "ar": {}
+ },
+ "lines": {
+  "en": [
+   "Dad was hiding one medicine from the surgeon.",
+   "Any other medicines? No, said Dad.",
+   "But a cousin gave him a jar. Herbal powder.",
+   "He hid it in his sock. Then under the pillow. Then in the flowers.",
+   "It's only herbs, he thought.",
+   "But the parrot saw everything.",
+   "Stop! Herbs count too.",
+   "Some can affect bleeding. Some can affect anaesthesia.",
+   "So before surgery, make one complete list.",
+   "One. Tablets, drops, inhalers, injections.",
+   "Two. Herbs, vitamins, and painkillers from the shop.",
+   "Three. Photograph every label. Name, dose, how often.",
+   "Four. Any allergy, or bad reaction.",
+   "Never stop or start a medicine on your own. Ask the doctor first.",
+   "So Dad showed the jar. The surgeon checked his plan. And the parrot? It works here now.",
+   "Healthbridge collects written opinions from hospitals you choose. For free.",
+   "Send this to someone planning treatment in India."
+  ],
+  "ar": [
+   "أخفى الأب دواءً عن الجرّاح.",
+   "هل من دواء آخر؟ لا، قال الأب.",
+   "لكن ابن عمه أعطاه علبة. أعشاب مطحونة.",
+   "خبّأها في الجورب. ثم تحت الوسادة. ثم بين الزهور.",
+   "قال لنفسه، مجرد أعشاب.",
+   "لكن الببغاء رأى كل شيء.",
+   "توقف! الأعشاب مهمة أيضًا.",
+   "بعضها قد يؤثر على النزيف. وبعضها على التخدير.",
+   "قبل العملية، اكتب قائمة كاملة.",
+   "أولًا، الأقراص، والقطرات، والبخاخات، والحقن.",
+   "ثانيًا، الأعشاب، والفيتامينات، وما تشتريه دون وصفة.",
+   "ثالثًا، صوّر كل ملصق. الاسم، والجرعة، وكم مرة.",
+   "رابعًا، أي حساسية، أو رد فعل سابق.",
+   "لا توقف دواءً ولا تبدأه وحدك. اسأل الطبيب أولًا.",
+   "أخيرًا أظهر الأب العلبة. وراجع الجرّاح خطته. والببغاء؟ صار يعمل هنا.",
+   "هيلث بريدج تجمع آراء مكتوبة من مستشفيات تختارها. مجانًا.",
+   "أرسل هذا الفيديو لمن يخطط للعلاج في الهند."
+  ],
+  "bn": [
+   "বাবা সার্জনের কাছে একটা ওষুধ লুকালেন।",
+   "আর কোনো ওষুধ খান? বাবা বললেন, না তো।",
+   "অথচ এক আত্মীয় দিয়েছিলেন একটা কৌটা। ভেষজ গুঁড়া।",
+   "লুকালেন মোজায়। তারপর বালিশের নিচে। তারপর ফুলদানিতে।",
+   "ভাবলেন, এ তো শুধু গাছগাছড়া।",
+   "কিন্তু টিয়া পাখি সব দেখে ফেলেছে।",
+   "থামুন! ভেষজের কথাও বলতে হবে।",
+   "কিছু ভেষজে রক্তপাত বাড়তে পারে। কিছু অ্যানেসথেসিয়ায় প্রভাব ফেলতে পারে।",
+   "তাই অপারেশনের আগে একটা পুরো তালিকা বানান।",
+   "এক। ট্যাবলেট, ড্রপ, ইনহেলার, ইনজেকশন।",
+   "দুই। ভেষজ, ভিটামিন, দোকানের ওষুধ।",
+   "তিন। প্রতিটি লেবেলের ছবি তুলুন। নাম, মাত্রা, কতবার।",
+   "চার। অ্যালার্জি থাকলে, সেটাও লিখুন।",
+   "নিজে থেকে কোনো ওষুধ বন্ধ বা শুরু নয়। আগে ডাক্তারকে জিজ্ঞেস করুন।",
+   "এবার বাবা কৌটা দেখালেন। সার্জন পরিকল্পনা মেলালেন। আর টিয়া? এখন এখানেই চাকরি করে।",
+   "হেলথব্রিজ আপনার পছন্দের হাসপাতাল থেকে লিখিত মতামত এনে দেয়। বিনামূল্যে।",
+   "ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে ভিডিওটা পাঠান।"
+  ],
+  "ru": [
+   "Папа скрыл от хирурга одно лекарство.",
+   "Что ещё принимаете? Ничего, сказал папа.",
+   "Но брат дал ему баночку. Порошок из трав.",
+   "Он спрятал её в носок. Потом под подушку. Потом в цветы.",
+   "Это же просто травы, думал он.",
+   "Но попугай всё видел.",
+   "Стоп! О травах тоже нужно сказать.",
+   "Одни могут влиять на кровотечение. Другие на наркоз.",
+   "Перед операцией составьте один полный список.",
+   "Первое. Таблетки, капли, ингаляторы, уколы.",
+   "Второе. Травы, витамины, лекарства без рецепта.",
+   "Третье. Сфотографируйте каждую этикетку. Название, доза, как часто.",
+   "Четвёртое. Аллергия, или плохая реакция.",
+   "Сами ничего не отменяйте и не начинайте. Сначала спросите врача.",
+   "И папа показал баночку. Хирург проверил план. А попугай? Он теперь здесь работает.",
+   "Healthbridge собирает письменные мнения выбранных вами больниц. Бесплатно.",
+   "Отправьте это видео тому, кто планирует лечение в Индии."
+  ],
+  "fr": [
+   "Papa a caché un médicament au chirurgien.",
+   "Vous prenez autre chose ? Non, dit papa.",
+   "Pourtant, un cousin lui a donné un pot. Des plantes en poudre.",
+   "Il l'a caché dans sa chaussette. Puis sous l'oreiller. Puis dans les fleurs.",
+   "Ce ne sont que des plantes, pense-t-il.",
+   "Mais le perroquet a tout vu.",
+   "Stop ! Les plantes, ça compte aussi.",
+   "Certaines peuvent agir sur les saignements. D'autres, sur l'anesthésie.",
+   "Avant l'opération, faites une seule liste complète.",
+   "Un. Comprimés, gouttes, inhalateurs, piqûres.",
+   "Deux. Plantes, vitamines, et médicaments sans ordonnance.",
+   "Trois. Photographiez chaque étiquette. Nom, dose, combien de fois.",
+   "Quatre. Les allergies, ou les mauvaises réactions.",
+   "N'arrêtez et ne commencez rien tout seul. Demandez d'abord au médecin.",
+   "Alors papa montre le pot. Le chirurgien revoit son plan. Et le perroquet ? Il travaille ici maintenant.",
+   "Healthbridge réunit les avis écrits des hôpitaux que vous choisissez. Gratuitement.",
+   "Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde."
+  ]
+ },
+ "labels": {
+  "en": {
+   "h1": "Dad HID one medicine",
+   "h2": "from the SURGEON!",
+   "any": "Anything else?",
+   "no": "NO!",
+   "saw": "I SAW IT!",
+   "medi": "MEDICINES",
+   "bleed": "Bleeding",
+   "ana": "Anaesthesia",
+   "list": "1 COMPLETE LIST",
+   "st1": "WHAT YOU TAKE",
+   "st2": "HERBS & VITAMINS",
+   "st3": "PHOTO THE LABELS",
+   "st4": "ALLERGIES",
+   "tab": "Tablets",
+   "drop": "Drops",
+   "inh": "Inhalers",
+   "inj": "Injections",
+   "herb": "Herbs",
+   "vit": "Vitamins",
+   "pain": "Painkillers",
+   "nm": "Name",
+   "ds": "Dose",
+   "hw": "How often",
+   "ach": "ACHOO!",
+   "stop": "STOP",
+   "start": "START",
+   "ask": "Ask the doctor first!",
+   "job": "MEDICINE CHECK",
+   "opin": "Written opinion",
+   "free": "FREE",
+   "ill": "Illustrative story",
+   "send": "Send this to someone",
+   "send2": "planning treatment in India",
+   "disc": "Licensed hospitals provide all medical care."
+  },
+  "ar": {
+   "h1": "أخفى الأب دواءً",
+   "h2": "عن الجرّاح!",
+   "any": "هل من شيء آخر؟",
+   "no": "لا!",
+   "saw": "رأيت كل شيء!",
+   "medi": "الأدوية",
+   "bleed": "النزيف",
+   "ana": "التخدير",
+   "list": "قائمة واحدة كاملة",
+   "st1": "ما تتناوله",
+   "st2": "أعشاب وفيتامينات",
+   "st3": "صوّر الملصقات",
+   "st4": "الحساسية",
+   "tab": "أقراص",
+   "drop": "قطرات",
+   "inh": "بخاخات",
+   "inj": "حقن",
+   "herb": "أعشاب",
+   "vit": "فيتامينات",
+   "pain": "دون وصفة",
+   "nm": "الاسم",
+   "ds": "الجرعة",
+   "hw": "كم مرة",
+   "ach": "هاتشو!",
+   "stop": "إيقاف",
+   "start": "بدء",
+   "ask": "اسأل الطبيب أولًا!",
+   "job": "فحص الأدوية",
+   "opin": "رأي مكتوب",
+   "free": "مجانًا",
+   "ill": "قصة توضيحية",
+   "send": "أرسل هذا الفيديو",
+   "send2": "لمن يخطط للعلاج في الهند",
+   "disc": "الرعاية الطبية تقدّمها مستشفيات مرخّصة."
+  },
+  "bn": {
+   "h1": "বাবা ওষুধ লুকালেন",
+   "h2": "সার্জনের কাছে!",
+   "any": "আর কোনো ওষুধ?",
+   "no": "না তো!",
+   "saw": "সব দেখেছি!",
+   "medi": "ওষুধ",
+   "bleed": "রক্তপাত",
+   "ana": "অ্যানেসথেসিয়া",
+   "list": "১টি পুরো তালিকা",
+   "st1": "যা যা খান",
+   "st2": "ভেষজ ও ভিটামিন",
+   "st3": "লেবেলের ছবি",
+   "st4": "অ্যালার্জি",
+   "tab": "ট্যাবলেট",
+   "drop": "ড্রপ",
+   "inh": "ইনহেলার",
+   "inj": "ইনজেকশন",
+   "herb": "ভেষজ",
+   "vit": "ভিটামিন",
+   "pain": "কেনা ওষুধ",
+   "nm": "নাম",
+   "ds": "মাত্রা",
+   "hw": "দিনে কতবার",
+   "ach": "হাঁচ্চো!",
+   "stop": "বন্ধ",
+   "start": "শুরু",
+   "ask": "আগে ডাক্তারকে বলুন!",
+   "job": "ওষুধ চেক",
+   "opin": "লিখিত মতামত",
+   "free": "বিনামূল্যে",
+   "ill": "কাল্পনিক গল্প",
+   "send": "এমন কাউকে পাঠান",
+   "send2": "যিনি ভারতে চিকিৎসার কথা ভাবছেন",
+   "disc": "চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।"
+  },
+  "ru": {
+   "h1": "Папа СКРЫЛ лекарство",
+   "h2": "от ХИРУРГА!",
+   "any": "Что-то ещё?",
+   "no": "НЕТ!",
+   "saw": "Я ВСЁ ВИДЕЛ!",
+   "medi": "ЛЕКАРСТВА",
+   "bleed": "Кровотечение",
+   "ana": "Наркоз",
+   "list": "1 ПОЛНЫЙ СПИСОК",
+   "st1": "ЧТО ПРИНИМАЕТЕ",
+   "st2": "ТРАВЫ И ВИТАМИНЫ",
+   "st3": "ФОТО ЭТИКЕТОК",
+   "st4": "АЛЛЕРГИЯ",
+   "tab": "Таблетки",
+   "drop": "Капли",
+   "inh": "Ингаляторы",
+   "inj": "Уколы",
+   "herb": "Травы",
+   "vit": "Витамины",
+   "pain": "Без рецепта",
+   "nm": "Название",
+   "ds": "Доза",
+   "hw": "Как часто",
+   "ach": "АПЧХИ!",
+   "stop": "СТОП",
+   "start": "СТАРТ",
+   "ask": "Сначала к врачу!",
+   "job": "ПРОВЕРКА ЛЕКАРСТВ",
+   "opin": "Мнение врача",
+   "free": "БЕСПЛАТНО",
+   "ill": "Вымышленная история",
+   "send": "Отправьте тому,",
+   "send2": "кто планирует лечение в Индии",
+   "disc": "Медицинскую помощь оказывают лицензированные больницы."
+  },
+  "fr": {
+   "h1": "Papa a CACHÉ un remède",
+   "h2": "au CHIRURGIEN !",
+   "any": "Autre chose ?",
+   "no": "NON !",
+   "saw": "J'AI TOUT VU !",
+   "medi": "MÉDICAMENTS",
+   "bleed": "Saignements",
+   "ana": "Anesthésie",
+   "list": "1 LISTE COMPLÈTE",
+   "st1": "CE QUE VOUS PRENEZ",
+   "st2": "PLANTES ET VITAMINES",
+   "st3": "PHOTO DES ÉTIQUETTES",
+   "st4": "ALLERGIES",
+   "tab": "Comprimés",
+   "drop": "Gouttes",
+   "inh": "Inhalateurs",
+   "inj": "Piqûres",
+   "herb": "Plantes",
+   "vit": "Vitamines",
+   "pain": "Sans ordonnance",
+   "nm": "Nom",
+   "ds": "Dose",
+   "hw": "Combien de fois",
+   "ach": "ATCHOUM !",
+   "stop": "ARRÊTER",
+   "start": "COMMENCER",
+   "ask": "D'abord le médecin !",
+   "job": "CONTRÔLE MÉDICAMENTS",
+   "opin": "Avis écrit",
+   "free": "GRATUIT",
+   "ill": "Histoire fictive",
+   "send": "Envoyez ceci à quelqu'un",
+   "send2": "qui prépare un traitement en Inde",
+   "disc": "Les soins sont assurés par des hôpitaux agréés."
+  }
+ },
+ "posts": {
+  "en": {
+   "yt_title": "Dad HID one medicine from the surgeon. The parrot saw everything #Shorts",
+   "caption": "Dad hid one medicine from the surgeon. 🤫🌿\n\n\"It's only herbs,\" he thought. But some herbs can affect bleeding, and some can affect anaesthesia.\n\nBefore surgery, make one complete list:\n1️⃣ Tablets, drops, inhalers, injections\n2️⃣ Herbs, teas, vitamins and anything bought without a prescription\n3️⃣ A photo of every label: name, dose, how often\n4️⃣ Any allergy or past bad reaction\n\nGive it to the surgeon and the anaesthetist early. Never stop or start a medicine on your own. Ask the doctor first.\n\n📤 Send this to someone planning treatment in India.\nWould your parents tell the doctor about their herbs?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nIllustrative story. General information, not medical advice. Licensed hospitals provide all medical care.\n\n#SurgeryTips #TreatmentInIndia #Kenya #Nigeria #HealthbridgeInternational",
+   "yt_tags": [
+    "before surgery",
+    "medicine list",
+    "herbal medicine and surgery",
+    "treatment in India",
+    "medical travel",
+    "Kenya",
+    "Nigeria",
+    "Healthbridge International"
+   ]
+  },
+  "ar": {
+   "yt_title": "أخفى الأب دواءً عن الجرّاح! لكن الببغاء رأى كل شيء #Shorts",
+   "caption": "أخفى الأب دواءً عن الجرّاح. 🤫🌿\n\nقال لنفسه: إنها مجرد أعشاب. لكن بعض الأعشاب قد يؤثر على النزيف، وبعضها قد يؤثر على التخدير.\n\nقبل العملية، اكتب قائمة واحدة كاملة:\n1️⃣ الأقراص والقطرات والبخاخات والحقن\n2️⃣ الأعشاب والفيتامينات وكل ما تشتريه دون وصفة\n3️⃣ صورة لكل ملصق: الاسم والجرعة وكم مرة في اليوم\n4️⃣ أي حساسية أو رد فعل سابق\n\nأعطِ القائمة مبكرًا للجرّاح وطبيب التخدير. لا توقف دواءً ولا تبدأ دواءً وحدك، اسأل الطبيب أولًا.\n\n📤 أرسل الفيديو لمن يخطط للعلاج في الهند.\nهل يخبر والداك الطبيب عن الأعشاب التي يتناولانها؟\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nقصة توضيحية. معلومات عامة وليست نصيحة طبية. الرعاية الطبية تقدّمها مستشفيات مرخّصة.\n\n#قبل_العملية #العلاج_في_الهند #العراق #السياحة_العلاجية",
+   "yt_tags": [
+    "قبل العملية الجراحية",
+    "العلاج في الهند",
+    "الأعشاب والتخدير",
+    "قائمة الأدوية",
+    "السياحة العلاجية",
+    "العراق",
+    "Healthbridge International"
+   ]
+  },
+  "bn": {
+   "yt_title": "সার্জনের কাছে ওষুধ লুকালেন বাবা! কিন্তু টিয়া সব দেখেছে #Shorts",
+   "caption": "বাবা সার্জনের কাছে একটা ওষুধ লুকালেন। 🤫🌿\n\nভাবলেন, এ তো শুধু গাছগাছড়া। কিন্তু কিছু ভেষজ রক্তপাতে, আর কিছু অ্যানেসথেসিয়ায় প্রভাব ফেলতে পারে।\n\nঅপারেশনের আগে একটা পুরো তালিকা বানান:\n1️⃣ ট্যাবলেট, ড্রপ, ইনহেলার, ইনজেকশন\n2️⃣ ভেষজ, ভিটামিন, আর প্রেসক্রিপশন ছাড়া কেনা ওষুধ\n3️⃣ প্রতিটি লেবেলের ছবি: নাম, মাত্রা, দিনে কতবার\n4️⃣ অ্যালার্জি বা আগের কোনো খারাপ প্রতিক্রিয়া\n\nতালিকাটা আগেভাগেই সার্জন ও অ্যানেসথেসিয়ার ডাক্তারকে দিন। নিজে নিজে কোনো ওষুধ বন্ধ বা শুরু করবেন না, আগে ডাক্তারকে জিজ্ঞেস করুন।\n\n📤 ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে পাঠান।\nআপনার বাবা-মা কি ডাক্তারকে ভেষজ ওষুধের কথা বলেন?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nকাল্পনিক গল্প। সাধারণ তথ্য, চিকিৎসা পরামর্শ নয়। চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।\n\n#ভারতে_চিকিৎসা #অপারেশনের_আগে #বাংলাদেশ #ঢাকা",
+   "yt_tags": [
+    "অপারেশনের আগে",
+    "ভারতে চিকিৎসা",
+    "ভেষজ ওষুধ",
+    "ওষুধের তালিকা",
+    "বাংলাদেশ থেকে ভারতে চিকিৎসা",
+    "ভারতের হাসপাতাল",
+    "Healthbridge International"
+   ]
+  },
+  "ru": {
+   "yt_title": "Папа СКРЫЛ лекарство от хирурга! Но попугай всё видел #Shorts",
+   "caption": "Папа скрыл от хирурга одно лекарство. 🤫🌿\n\n«Это же просто травы», думал он. Но одни травы могут влиять на кровотечение, а другие на наркоз.\n\nПеред операцией составьте один полный список:\n1️⃣ Таблетки, капли, ингаляторы, уколы\n2️⃣ Травы, чаи, витамины и всё, что куплено без рецепта\n3️⃣ Фото каждой этикетки: название, доза, сколько раз в день\n4️⃣ Любая аллергия или плохая реакция в прошлом\n\nОтдайте список хирургу и анестезиологу заранее. Не отменяйте и не начинайте лекарства сами, сначала спросите врача.\n\n📤 Отправьте тому, кто планирует лечение в Индии.\nА ваши родители говорят врачу о травах?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nВымышленная история. Общая информация, не медицинский совет. Медицинскую помощь оказывают лицензированные больницы.\n\n#передоперацией #лечениевиндии #Узбекистан #Казахстан",
+   "yt_tags": [
+    "перед операцией",
+    "травы и наркоз",
+    "список лекарств",
+    "лечение в Индии",
+    "медицинский туризм",
+    "Узбекистан",
+    "Казахстан",
+    "Healthbridge International"
+   ]
+  },
+  "fr": {
+   "yt_title": "Papa a CACHÉ un remède au chirurgien ! Mais le perroquet a tout vu #Shorts",
+   "caption": "Papa a caché un médicament au chirurgien. 🤫🌿\n\n« Ce ne sont que des plantes », pense-t-il. Mais certaines plantes peuvent agir sur les saignements, et d'autres sur l'anesthésie.\n\nAvant l'opération, faites une seule liste complète :\n1️⃣ Comprimés, gouttes, inhalateurs, piqûres\n2️⃣ Plantes, tisanes, vitamines et tout ce qu'on achète sans ordonnance\n3️⃣ Une photo de chaque étiquette : nom, dose, combien de fois par jour\n4️⃣ Les allergies ou les mauvaises réactions passées\n\nDonnez-la tôt au chirurgien et à l'anesthésiste. N'arrêtez rien et ne commencez rien tout seul, demandez d'abord au médecin.\n\n📤 Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde.\nVos parents parlent-ils de leurs plantes au médecin ?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nHistoire fictive. Informations générales, pas un avis médical. Les soins sont assurés par des hôpitaux agréés.\n\n#AvantOperation #TraitementEnInde #Senegal #CoteDIvoire",
+   "yt_tags": [
+    "avant une opération",
+    "plantes et anesthésie",
+    "liste des médicaments",
+    "traitement en Inde",
+    "tourisme médical Inde",
+    "Sénégal",
+    "Côte d'Ivoire",
+    "Healthbridge International"
+   ]
+  }
+ }
+}

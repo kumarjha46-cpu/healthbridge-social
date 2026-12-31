@@ -73,6 +73,7 @@ WHO = {
  'doctor':   dict(top='f3f7fa', leg='3d5f7a', skin=hx('c98f68'), hair=hx('3a2620'), inner='2f9fb3'),
  'doctor2':  dict(top='f3f7fa', leg='3a4658', skin=hx('dca27c'), hair=hx('23262e'), inner='5b7ee0'),
  'doctor3':  dict(top='f3f7fa', leg='3a4658', skin=hx('a8714d'), hair=hx('c9ced6'), inner='b2577a', style='doctor2'),
+ 'surgeon':  dict(top='f3f7fa', leg='2f7f8c', skin=hx('dca27c'), hair=hx('23262e'), inner='2f9fa8', style='doctor2', cap='2f9fa8'),   # theatre cap
  'homedoc':  dict(top='f3f7fa', leg='3d5f7a', skin=hx('e3ad88'), hair=hx('8c4a2f'), inner='6a9f5b', style='doctor'),
  'aunt':     dict(top='5a8f6b', leg='3b5a48', skin=hx('d39a75'), hair=hx('e0913f'), style='mother'),
  'aunt2':    dict(top='d98f1f', leg='6d3b55', skin=hx('b97f58'), hair=hx('7a5aa8'), style='mother'),
@@ -141,6 +142,8 @@ def person(c, who, x, y, s, t, mood=0., talk=0., hands=None, sit=False, look=(0,
         c.save(); c.append_path(path); c.clip(); c.move_to(-100, 10); c.curve_to(-80, 34, -66, 40, -44, 36); c.curve_to(-20, 24, 20, 24, 44, 36); c.curve_to(66, 40, 80, 34, 100, 10); c.line_to(100, 120); c.line_to(-100, 120); c.close_path(); col(c, mix(hair, sk, .12)); c.fill(); c.restore()
     if who in ('son', 'doctor2'):
         c.move_to(-94, -4); c.curve_to(-108, -110, -50, -140, 14, -132); c.curve_to(80, -136, 108, -84, 94, -4); c.curve_to(86, -40, 78, -56, 60, -64); c.curve_to(20, -50, -30, -58, -58, -74); c.curve_to(-80, -56, -86, -30, -94, -4); c.close_path(); col(c, hair); c.fill()
+        if p.get('cap'):
+            kc = hx(p['cap']); c.move_to(-98, -38); c.curve_to(-116, -132, -56, -158, 0, -158); c.curve_to(56, -158, 116, -132, 98, -38); c.curve_to(60, -62, -60, -62, -98, -38); c.close_path(); col(c, kc); c.fill(); c.move_to(-99, -30); c.curve_to(-60, -58, 60, -58, 99, -30); c.line_to(98, -56); c.curve_to(60, -84, -60, -84, -98, -56); c.close_path(); col(c, shade(kc, .8)); c.fill()
     if who == 'father':
         c.move_to(-94, 6); c.curve_to(-112, -90, -70, -124, 0, -124); c.curve_to(70, -124, 112, -90, 94, 6); c.curve_to(84, -40, 74, -70, 40, -78); c.curve_to(10, -84, -10, -84, -40, -78); c.curve_to(-74, -70, -84, -40, -94, 6); c.close_path(); col(c, hair); c.fill()
     if who == 'guide':

@@ -19,7 +19,7 @@ def norm(x, l):
     for a, b in (('أ', 'ا'), ('إ', 'ا'), ('آ', 'ا'), ('ى', 'ي'), ('ة', 'ه'), ('ё', 'е')): x = x.replace(a, b)
     return re.sub(r'[^\w\u0900-\u09ff]', '', bn_latin(x) if l == 'bn' else x)
 def main(story, l, only=None):
-    J = json.load(open(story+'/story.json')); lines = J['lines'][l]; say = J.get('say', {}).get(l, {}); out = f"{W}/{J['slug']}/voice"; os.makedirs(out, exist_ok=True); T = tts_bn() if l == 'bn' else tts_multi(); R = asr(l); bad = []; tot = 0
+    J = json.load(open(story+'/story.json')); SPEED.update(J.get('speed', {})); lines = J['lines'][l]; say = J.get('say', {}).get(l, {}); out = f"{W}/{J['slug']}/voice"; os.makedirs(out, exist_ok=True); T = tts_bn() if l == 'bn' else tts_multi(); R = asr(l); bad = []; tot = 0
     for i, t in enumerate(lines):
         if only and i not in only: continue
         t = say.get(str(i), t).replace('\u00a0', ' '); best = None
