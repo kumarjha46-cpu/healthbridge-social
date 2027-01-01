@@ -1,0 +1,370 @@
+{
+ "slug": "2027-01-01-fox-cure",
+ "topic": "A fox promises a 100% cure: 5 warning signs when someone arranges treatment for you",
+ "engine": "clay",
+ "who": [
+  "fox",
+  "mouse",
+  "eleph",
+  "fox",
+  "mouse",
+  "fox",
+  "mouse",
+  "fox",
+  "fox",
+  "mouse",
+  "mouse",
+  "mouse",
+  "mouse",
+  "mouse",
+  "owl",
+  "eleph",
+  "mouse",
+  "mouse",
+  "mouse"
+ ],
+ "cast": {
+  "fox": {
+   "sid": 7,
+   "speed": 1.06,
+   "pitch": 0,
+   "bn": {
+    "pitch": -3.2,
+    "speed": 1.04
+   }
+  },
+  "eleph": {
+   "sid": 9,
+   "speed": 0.96,
+   "pitch": -2.5,
+   "bn": {
+    "pitch": -6,
+    "speed": 0.98
+   }
+  },
+  "mouse": {
+   "sid": 1,
+   "speed": 1.03,
+   "pitch": 2.2,
+   "bn": {
+    "pitch": 2.4
+   }
+  },
+  "owl": {
+   "sid": 4,
+   "speed": 1.04,
+   "pitch": 0,
+   "bn": {
+    "pitch": -1,
+    "speed": 1.05
+   }
+  }
+ },
+ "gaps": [
+  0.35,
+  0.4,
+  0.3,
+  0.35,
+  0.2,
+  0.4,
+  0.2,
+  0.45,
+  0.4,
+  0.35,
+  0.4,
+  0.85,
+  1.15,
+  0.35,
+  0.5,
+  0.45,
+  0.35,
+  0.35,
+  2.0
+ ],
+ "speed": {
+  "ar": 1.16,
+  "bn": 1.2,
+  "ru": 1.08,
+  "fr": 1.08
+ },
+ "say": {
+  "ru": {
+   "17": "Хелсбридж бесплатно соберёт письменные сметы из больниц, которые выберете вы."
+  }
+ },
+ "lines": {
+  "en": [
+   "One hundred percent cure! Guaranteed!",
+   "Grandpa believed the fox. I didn't.",
+   "Will my knee be like new?",
+   "Brand new! But pay today. Only today!",
+   "Which hospital, sir?",
+   "Um... that's a secret.",
+   "Can we have a receipt?",
+   "No need! Send it to my own account.",
+   "And I'll keep your passports.",
+   "Grandpa, that's five red flags!",
+   "He promises a cure. He rushes you. He hides the hospital. No receipt. He keeps your passport.",
+   "Sir, please write it all down. And sign here.",
+   "And suddenly, no more fox.",
+   "So Grandpa called the hospital himself. He found the number on its own website.",
+   "I can't promise a cure. But I'll explain the chances and the risks. In writing.",
+   "Now that, I trust.",
+   "Check everyone for these flags. Even us.",
+   "Healthbridge brings you written estimates, free, from hospitals you choose.",
+   "Send this to someone planning treatment in India."
+  ],
+  "ru": [
+   "Сто процентов вылечим! Гарантия!",
+   "Дедушка поверил лису. А я нет.",
+   "Моё колено будет как новое?",
+   "Как новое! Но платите сегодня. Только сегодня!",
+   "А в какой больнице?",
+   "Эм... это секрет.",
+   "А чек дадите?",
+   "Зачем чек? Переводите на мой личный счёт.",
+   "А ваши паспорта останутся у меня.",
+   "Дедушка, тут пять красных флажков!",
+   "Обещает вылечить. Торопит. Скрывает больницу. Не даёт чек. Забирает паспорт.",
+   "Запишите всё это, пожалуйста. И подпишите.",
+   "И лиса как не бывало.",
+   "Тогда дедушка сам позвонил в больницу. Номер он нашёл на её сайте.",
+   "Обещать полное выздоровление я не могу. Но объясню шансы и риски. Письменно.",
+   "Вот этому я верю.",
+   "Проверяйте так каждого. Даже нас.",
+   "Healthbridge бесплатно соберёт письменные сметы из больниц, которые выберете вы.",
+   "Отправьте это видео тому, кто планирует лечение в Индии."
+  ],
+  "ar": [
+   "شفاء مئة بالمئة! مضمون!",
+   "صدّق جدّي الثعلب. أما أنا فلا.",
+   "هل ستعود ركبتي كالجديدة؟",
+   "كالجديدة! لكن ادفع اليوم. اليوم فقط!",
+   "في أي مستشفى يا سيدي؟",
+   "آه... هذا سر.",
+   "هل تعطينا إيصالًا؟",
+   "لا داعي! حوّل المال إلى حسابي.",
+   "وسأحتفظ بجوازات السفر.",
+   "جدّي، هذه خمس علامات خطر!",
+   "يعد بالشفاء. يستعجلك. يخفي اسم المستشفى. لا إيصال. يأخذ جوازك.",
+   "من فضلك اكتب كل هذا. ووقّع هنا.",
+   "وفجأة، اختفى الثعلب.",
+   "فاتصل جدّي بالمستشفى بنفسه. وجد الرقم على موقعه الرسمي.",
+   "لا أستطيع أن أعدك بالشفاء. لكن سأشرح لك الفرص والمخاطر. كتابةً.",
+   "هذا كلام أثق به.",
+   "تحقّق من الجميع هكذا. حتى منّا.",
+   "هيلث بريدج تحضر لك تقديرات مكتوبة مجانًا، من مستشفيات تختارها.",
+   "أرسل هذا الفيديو لمن يخطط للعلاج في الهند."
+  ],
+  "bn": [
+   "একশো ভাগ সেরে যাবে! গ্যারান্টি!",
+   "দাদু শিয়ালকে বিশ্বাস করলেন। আমি করিনি।",
+   "আমার হাঁটু কি নতুনের মতো হবে?",
+   "একদম নতুন! কিন্তু টাকা দিতে হবে আজই। শুধু আজ!",
+   "কোন হাসপাতালে নেবেন?",
+   "উম... সেটা গোপন।",
+   "একটা রসিদ দেবেন?",
+   "রসিদ লাগবে না! আমার অ্যাকাউন্টে পাঠান।",
+   "আর পাসপোর্ট আমার কাছে থাকবে।",
+   "দাদু, এ তো পাঁচটা বিপদের চিহ্ন!",
+   "সারানোর কথা দেয়। তাড়া দেয়। হাসপাতালের নাম লুকায়। রসিদ দেয় না। পাসপোর্ট রেখে দেয়।",
+   "সব কথা লিখে দিন তো। এখানে সই করুন।",
+   "ব্যস! শিয়াল পালিয়ে গেল।",
+   "এবার দাদু নিজেই হাসপাতালে ফোন করলেন। নম্বর পেলেন তাদের ওয়েবসাইটে।",
+   "সেরে যাবেই, এমন কথা দিতে পারি না। তবে সম্ভাবনা আর ঝুঁকি বুঝিয়ে দেব। লিখে দেব।",
+   "এই কথায় ভরসা হয়।",
+   "সবাইকে এভাবেই যাচাই করুন। আমাদেরও।",
+   "হেলথব্রিজ আপনার পছন্দের হাসপাতাল থেকে খরচের লিখিত হিসাব এনে দেয়। বিনামূল্যে।",
+   "ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে ভিডিওটা পাঠান।"
+  ],
+  "fr": [
+   "Guérison à cent pour cent ! Garantie !",
+   "Papi a cru le renard. Moi, non.",
+   "Mon genou sera comme neuf ?",
+   "Comme neuf ! Mais payez aujourd'hui. Seulement aujourd'hui !",
+   "Dans quel hôpital, monsieur ?",
+   "Euh... c'est un secret.",
+   "On peut avoir un reçu ?",
+   "Pas besoin ! Envoyez l'argent sur mon compte.",
+   "Et je garde vos passeports.",
+   "Papi, ça fait cinq signaux d'alerte !",
+   "Il promet la guérison. Il vous presse. Il cache l'hôpital. Pas de reçu. Il garde le passeport.",
+   "Écrivez tout ça, s'il vous plaît. Et signez ici.",
+   "Et hop, plus de renard.",
+   "Alors Papi a appelé l'hôpital lui-même. Le numéro était sur son site officiel.",
+   "Je ne peux pas promettre la guérison. Mais j'expliquerai les chances et les risques. Par écrit.",
+   "Ça, j'y crois.",
+   "Vérifiez tout le monde comme ça. Même nous.",
+   "Healthbridge vous obtient des devis écrits, gratuitement, des hôpitaux que vous choisissez.",
+   "Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde."
+  ]
+ },
+ "labels": {
+  "en": {
+   "h1": "He promised Grandpa a",
+   "h2": "100% CURE!",
+   "f1": "“100% cure!”",
+   "f2": "“Pay today!”",
+   "f3": "Hides the hospital",
+   "f4": "No receipt",
+   "f5": "Keeps your passport",
+   "site": "Official website",
+   "ch": "Chances",
+   "ri": "Risks",
+   "writ": "IN WRITING",
+   "est": "Written estimates",
+   "free": "FREE",
+   "ill": "Illustrative story",
+   "send": "Send this to someone",
+   "send2": "planning treatment in India",
+   "disc": "Licensed hospitals provide all medical care."
+  },
+  "ru": {
+   "h1": "Дедушке обещали",
+   "h2": "100% ИЗЛЕЧЕНИЕ!",
+   "f1": "«Вылечим на 100%!»",
+   "f2": "«Платите сегодня!»",
+   "f3": "Скрывает больницу",
+   "f4": "Не даёт чек",
+   "f5": "Забирает паспорт",
+   "site": "Официальный сайт",
+   "ch": "Шансы",
+   "ri": "Риски",
+   "writ": "ПИСЬМЕННО",
+   "est": "Письменные сметы",
+   "free": "БЕСПЛАТНО",
+   "ill": "Вымышленная история",
+   "send": "Отправьте тому,",
+   "send2": "кто планирует лечение в Индии",
+   "disc": "Медицинскую помощь оказывают лицензированные больницы."
+  },
+  "ar": {
+   "h1": "وعدوا جدّي بشفاء",
+   "h2": "مئة بالمئة!",
+   "f1": "«شفاء مضمون!»",
+   "f2": "«ادفع اليوم!»",
+   "f3": "يخفي اسم المستشفى",
+   "f4": "لا إيصال",
+   "f5": "يأخذ جوازك",
+   "site": "الموقع الرسمي",
+   "ch": "الفرص",
+   "ri": "المخاطر",
+   "writ": "كتابةً",
+   "est": "تقديرات مكتوبة",
+   "free": "مجانًا",
+   "ill": "قصة توضيحية",
+   "send": "أرسل هذا الفيديو",
+   "send2": "لمن يخطط للعلاج في الهند",
+   "disc": "الرعاية الطبية تقدّمها مستشفيات مرخّصة."
+  },
+  "bn": {
+   "h1": "দাদুকে কথা দিল,",
+   "h2": "১০০% সেরে যাবে!",
+   "f1": "“১০০% সারবে!”",
+   "f2": "“টাকা দিন আজই!”",
+   "f3": "হাসপাতালের নাম লুকায়",
+   "f4": "রসিদ দেয় না",
+   "f5": "পাসপোর্ট রেখে দেয়",
+   "site": "হাসপাতালের ওয়েবসাইট",
+   "ch": "সম্ভাবনা",
+   "ri": "ঝুঁকি",
+   "writ": "লিখিত",
+   "est": "খরচের লিখিত হিসাব",
+   "free": "বিনামূল্যে",
+   "ill": "কাল্পনিক গল্প",
+   "send": "এমন কাউকে পাঠান",
+   "send2": "যিনি ভারতে চিকিৎসার কথা ভাবছেন",
+   "disc": "চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।"
+  },
+  "fr": {
+   "h1": "On a promis à Papi :",
+   "h2": "100 % GUÉRI !",
+   "f1": "« Guérison à 100 % ! »",
+   "f2": "« Payez aujourd'hui ! »",
+   "f3": "Cache l'hôpital",
+   "f4": "Pas de reçu",
+   "f5": "Garde le passeport",
+   "site": "Site officiel",
+   "ch": "Chances",
+   "ri": "Risques",
+   "writ": "PAR ÉCRIT",
+   "est": "Devis écrits",
+   "free": "GRATUIT",
+   "ill": "Histoire fictive",
+   "send": "Envoyez ceci à quelqu'un",
+   "send2": "qui prépare un traitement en Inde",
+   "disc": "Les soins sont assurés par des hôpitaux agréés."
+  }
+ },
+ "posts": {
+  "en": {
+   "yt_title": "The fox promised a 100% CURE. The little mouse saw 5 red flags #Shorts",
+   "caption": "\"100% cure! Guaranteed!\" said the fox. 🦊🚩\n\nGrandpa Elephant believed him. The little mouse counted five red flags:\n1️⃣ He promises a cure. No honest doctor can promise that\n2️⃣ \"Pay today, only today!\"\n3️⃣ He hides the name of the hospital\n4️⃣ No receipt, and the money goes to his own account\n5️⃣ He wants to keep your passport. Show it, give a copy, keep the original\n\nBefore you pay anyone, call the hospital yourself. Use the number on its own website, and ask for the opinion and the estimate in writing. Check everyone this way. Even us.\n\n📤 Send this to someone planning treatment in India.\nHas anyone ever promised your family a \"100% cure\"?\n🐌 P.S. A little snail is hiding in this film. Did you spot it?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nIllustrative story. General information, not medical advice. Licensed hospitals provide all medical care.\n\n#TreatmentInIndia #RedFlags #Kenya #Nigeria #HealthbridgeInternational",
+   "yt_tags": [
+    "treatment in India",
+    "medical travel",
+    "red flags",
+    "100% cure",
+    "medical agent",
+    "Kenya",
+    "Nigeria",
+    "clay animation",
+    "Healthbridge International"
+   ]
+  },
+  "ar": {
+   "yt_title": "الثعلب وعد بشفاء ١٠٠٪! لكن الفأرة كشفت ٥ علامات خطر #Shorts",
+   "caption": "«شفاء مئة بالمئة! مضمون!» هكذا قال الثعلب. 🦊🚩\n\nصدّقه الجد الفيل. أما الفأرة الصغيرة فرأت خمس علامات خطر:\n1️⃣ يعد بالشفاء. لا يوجد طبيب صادق يضمن ذلك\n2️⃣ «ادفع اليوم، اليوم فقط!»\n3️⃣ يخفي اسم المستشفى\n4️⃣ لا إيصال، والمال يذهب إلى حسابه الشخصي\n5️⃣ يريد الاحتفاظ بجواز سفرك. اعرضه وأعطِ نسخة، واحتفظ بالأصل\n\nقبل أن تدفع لأي شخص، اتصل بالمستشفى بنفسك على الرقم الموجود في موقعه الرسمي، واطلب الرأي وتقدير التكلفة كتابةً. تحقّق من الجميع بهذه الطريقة. حتى منّا.\n\n📤 أرسل الفيديو لمن يخطط للعلاج في الهند.\nهل وعدكم أحد من قبل بشفاء مئة بالمئة؟\n🐌 هناك حلزون صغير مختبئ في الفيديو. هل رأيته؟\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nقصة توضيحية. معلومات عامة وليست نصيحة طبية. الرعاية الطبية تقدّمها مستشفيات مرخّصة.\n\n#العلاج_في_الهند #السياحة_العلاجية #العراق #علامات_خطر",
+   "yt_tags": [
+    "العلاج في الهند",
+    "السياحة العلاجية",
+    "علامات الخطر",
+    "شفاء مضمون",
+    "العراق",
+    "رسوم متحركة",
+    "Healthbridge International"
+   ]
+  },
+  "bn": {
+   "yt_title": "শিয়ালের গ্যারান্টি: ১০০% সেরে যাবে! ইঁদুর দেখল ৫টি বিপদের চিহ্ন #Shorts",
+   "caption": "“একশো ভাগ সেরে যাবে! গ্যারান্টি!” বলল শিয়াল। 🦊🚩\n\nহাতি দাদু বিশ্বাস করলেন। কিন্তু ছোট্ট ইঁদুর দেখল পাঁচটা বিপদের চিহ্ন:\n1️⃣ সারিয়ে দেওয়ার কথা দেয়। কোনো সৎ ডাক্তার এমন গ্যারান্টি দেন না\n2️⃣ “টাকা দিন আজই, শুধু আজ!”\n3️⃣ হাসপাতালের নাম লুকায়\n4️⃣ রসিদ দেয় না, টাকা চায় নিজের অ্যাকাউন্টে\n5️⃣ পাসপোর্ট নিজের কাছে রাখতে চায়। পাসপোর্ট দেখান, কপি দিন, আসলটা নিজের কাছে রাখুন\n\nকাউকে টাকা দেওয়ার আগে নিজেই হাসপাতালে ফোন করুন। নম্বর নিন হাসপাতালের নিজের ওয়েবসাইট থেকে। মতামত আর খরচের হিসাব লিখিত চান। সবাইকে এভাবেই যাচাই করুন। আমাদেরও।\n\n📤 ভারতে চিকিৎসার কথা ভাবছেন, এমন কাউকে পাঠান।\nআপনাদের কি কেউ কখনও “১০০% সেরে যাবে” বলে কথা দিয়েছে?\n🐌 ভিডিওতে একটা ছোট্ট শামুক লুকিয়ে আছে। দেখেছেন?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nকাল্পনিক গল্প। সাধারণ তথ্য, চিকিৎসা পরামর্শ নয়। চিকিৎসাসেবা দেয় লাইসেন্সপ্রাপ্ত হাসপাতাল।\n\n#ভারতে_চিকিৎসা #মেডিকেল_ভিসা #বাংলাদেশ #ঢাকা",
+   "yt_tags": [
+    "ভারতে চিকিৎসা",
+    "বাংলাদেশ থেকে ভারতে চিকিৎসা",
+    "দালাল থেকে সাবধান",
+    "ভারতের হাসপাতাল",
+    "কার্টুন",
+    "বাংলাদেশ",
+    "Healthbridge International"
+   ]
+  },
+  "ru": {
+   "yt_title": "Лис обещал 100% ИЗЛЕЧЕНИЕ! А мышка заметила 5 красных флажков #Shorts",
+   "caption": "«Сто процентов вылечим! Гарантия!» сказал лис. 🦊🚩\n\nДедушка-слон поверил. А маленькая мышка насчитала пять красных флажков:\n1️⃣ Обещает вылечить. Ни один честный врач такого не гарантирует\n2️⃣ «Платите сегодня, только сегодня!»\n3️⃣ Скрывает название больницы\n4️⃣ Не даёт чек и просит перевести деньги на личный счёт\n5️⃣ Хочет оставить паспорт у себя. Покажите, дайте копию, а оригинал храните сами\n\nПрежде чем кому-то платить, позвоните в больницу сами. Номер возьмите на её собственном сайте и попросите мнение врача и смету письменно. Проверяйте так каждого. Даже нас.\n\n📤 Отправьте тому, кто планирует лечение в Индии.\nА вам обещали «100% излечение»?\n🐌 В мультфильме прячется маленькая улитка. Заметили?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nВымышленная история. Общая информация, не медицинский совет. Медицинскую помощь оказывают лицензированные больницы.\n\n#лечениевиндии #медицинскийтуризм #Узбекистан #Казахстан",
+   "yt_tags": [
+    "лечение в Индии",
+    "медицинский туризм",
+    "красные флажки",
+    "100% излечение",
+    "мультфильм",
+    "Узбекистан",
+    "Казахстан",
+    "Healthbridge International"
+   ]
+  },
+  "fr": {
+   "yt_title": "Le renard promet 100 % de GUÉRISON ! La souris voit 5 signaux d'alerte #Shorts",
+   "caption": "« Guérison à 100 % ! Garantie ! » dit le renard. 🦊🚩\n\nPapi l'éléphant l'a cru. La petite souris, elle, a compté cinq signaux d'alerte :\n1️⃣ Il promet la guérison. Aucun médecin honnête ne peut la garantir\n2️⃣ « Payez aujourd'hui, seulement aujourd'hui ! »\n3️⃣ Il cache le nom de l'hôpital\n4️⃣ Pas de reçu, et l'argent va sur son propre compte\n5️⃣ Il veut garder votre passeport. Montrez-le, donnez une copie, gardez l'original\n\nAvant de payer qui que ce soit, appelez l'hôpital vous-même. Prenez le numéro sur son propre site, et demandez l'avis et le devis par écrit. Vérifiez tout le monde comme ça. Même nous.\n\n📤 Envoyez cette vidéo à quelqu'un qui prépare un traitement en Inde.\nVous a-t-on déjà promis une « guérison à 100 % » ?\n🐌 Un petit escargot se cache dans le film. L'avez-vous vu ?\n\nWhatsApp +91 87961 77360 · healthbridgeintl.com\nHistoire fictive. Informations générales, pas un avis médical. Les soins sont assurés par des hôpitaux agréés.\n\n#TraitementEnInde #TourismeMedical #Senegal #CoteDIvoire",
+   "yt_tags": [
+    "traitement en Inde",
+    "tourisme médical Inde",
+    "signaux d'alerte",
+    "guérison garantie",
+    "dessin animé",
+    "Sénégal",
+    "Côte d'Ivoire",
+    "Healthbridge International"
+   ]
+  }
+ }
+}

@@ -1,5 +1,6 @@
-"""python3 voice.py stories/<slug> <lang|all> [line numbers]  -> voice files in $HB_WORK/<slug>/voice, each checked by speech recognition."""
-import sys, os, re, json, glob, difflib, numpy as np, soundfile as sf, sherpa_onnx as s
+"""python3 voice.py stories/<slug> <lang|all> [line numbers]  -> voice files in $HB_WORK/<slug>/voice, each checked by speech recognition.
+A story with several speakers has "who" (one role name per line) and "cast": {"fox": {"sid": 7, "speed": 1.05, "pitch": 0, "bn": {"pitch": -3}}}. sid 0-4 are women, 5-9 men (9 is the deepest); Bangla has one voice, so its roles differ by pitch (semitones)."""
+import sys, os, re, json, glob, difflib, subprocess, numpy as np, soundfile as sf, sherpa_onnx as s
 M = os.environ.get('HB_MODELS', '/home/claude/hb_models')+'/'; W = os.environ.get('HB_WORK', '/home/claude/hb_work')
 SPEED = dict(en=1.04, ar=1.12, ru=1.02, fr=1.04, bn=1.06)
 def tts_multi():
@@ -11,6 +12,9 @@ def asr(l):
     w = M+'sherpa-onnx-whisper-small/small-'; return s.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx', decoder=w+'decoder.int8.onnx', tokens=w+'tokens.txt', num_threads=2, language=l)
 def trim(a, sr):
     e = np.convolve(np.abs(a), np.ones(int(.01*sr))/int(.01*sr), 'same'); i = np.where(e > .02*np.abs(a).max())[0]; y = a[max(0, i[0]-int(.02*sr)):i[-1]+int(.05*sr)].copy(); f = int(.02*sr); y[-f:] *= np.linspace(1, 0, f); return y
+def pitch(y, sr, st):   # higher or lower voice, same length
+    if not st: return y
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-af', f'rubberband=pitch={2**(st/12):.5f}:formant=shifted:pitchq=quality', '-f', 'f32le', '-ar', str(sr), '-'], input=y.astype(np.float32).tobytes(), stdout=subprocess.PIPE, check=True); return np.frombuffer(r.stdout, np.float32).copy()
 def bn_latin(x):   # the Bangla checker sometimes answers in Devanagari: compare on a common script
     return ''.join(chr(ord(c)-0x80) if 0x980 <= ord(c) <= 0x9ff else c for c in x)
 DIG = {'en': 'zero one two three four'.split(), 'fr': 'zéro un deux trois quatre'.split(), 'ru': [], 'ar': [], 'bn': []}
@@ -22,11 +26,11 @@ def main(story, l, only=None):
     J = json.load(open(story+'/story.json')); SPEED.update(J.get('speed', {})); lines = J['lines'][l]; say = J.get('say', {}).get(l, {}); out = f"{W}/{J['slug']}/voice"; os.makedirs(out, exist_ok=True); T = tts_bn() if l == 'bn' else tts_multi(); R = asr(l); bad = []; tot = 0
     for i, t in enumerate(lines):
         if only and i not in only: continue
-        t = say.get(str(i), t).replace('\u00a0', ' '); best = None
+        t = say.get(str(i), t).replace('\u00a0', ' '); best = None; who = J.get('cast', {}).get((J.get('who') or ['']*99)[i], {}); who = {**who, **who.get(l, {})}; sid, sp, st = who.get('sid', 0), SPEED[l]*who.get('speed', 1), who.get('pitch', 0)
         for k in range(6):
-            if l == 'bn': a = T.generate(t, sid=0, speed=SPEED[l]*(1-.03*k))
-            else: g = s.GenerationConfig(); g.sid = 0; g.num_steps = 12; g.speed = SPEED[l]*(1-.02*k); g.extra = {'lang': l}; a = T.generate(t, g)
-            sr = a.sample_rate; y = trim(np.array(a.samples, dtype=np.float32), sr); y = y/np.abs(y).max()*.9; q = R.create_stream()
+            if l == 'bn': a = T.generate(t, sid=0, speed=sp*(1-.03*k))
+            else: g = s.GenerationConfig(); g.sid = sid; g.num_steps = 12; g.speed = sp*(1-.02*k); g.extra = {'lang': l}; a = T.generate(t, g)
+            sr = a.sample_rate; y = trim(pitch(np.array(a.samples, dtype=np.float32), sr, st), sr); y = y/np.abs(y).max()*.9; q = R.create_stream()
             if l != 'bn': q.set_option('max_tokens_per_second', '20')
             q.accept_waveform(sr, np.concatenate([y, np.zeros(int(.3*sr), np.float32)])); R.decode_stream(q); x = q.result.text; r = difflib.SequenceMatcher(None, norm(t, l), norm(x, l)).ratio()
             if best is None or r > best[0]: best = (r, y, sr, x)

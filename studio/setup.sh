@@ -11,4 +11,6 @@ get tts-models sherpa-onnx-supertonic-3-tts-int8-2026-05-11
 get tts-models vits-coqui-bn-custom_female
 get asr-models sherpa-onnx-whisper-small
 get asr-models sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12
+# 3D engine for studio/clay (the browser and playwright are already on the machine)
+[ -d "$HB_WORK/three/node_modules/three" ] || (mkdir -p "$HB_WORK/three" && cd "$HB_WORK/three" && npm init -y >/dev/null && npm i three@0.169 2>&1 | tail -1) && echo "ready: three.js"
 echo "studio ready"
