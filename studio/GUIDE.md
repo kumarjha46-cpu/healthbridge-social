@@ -14,6 +14,7 @@ Why: short English text videos (3-28 Dec 2026) averaged 38 views on YouTube and 
 
 ## Files
 - `clay/` the 3D studio (three.js in a headless browser), the default engine now. `engine.js` has materials, soft shapes (`ball`, `cap`, `cyl`, `cone`, `block`, `ring`, `lathe`, `Hose` = bendy limb, `Eye`), `shot()` = camera and light, `shake`, 3D digits (`glyph`), signs (`tex`, `decal`, `words`), flat text on top (`txt`, `paper`, `shownText`), word-by-word `captions` in the colour of the speaker, `mouth(role, t)`, `flags`, `logo2`. Change materials, light, colours, shapes, captions and frame rate to get another style: clay is only one of many things it can do. `render.js` makes contact sheets and films, `render_all.sh` does all five languages, `timeline.py` makes the times and the soundtrack (plucked strings, whistle, clarinet, sound effects; write new music for a new style).
+- `voxel/engine.js` a second look on the same base: models made of blocks (`vox`, `Vox.mesh`), camera without perspective (`iso`), pixel letters (`pt`, `pbox`, `heart`), a dialogue box that fills word by word (`dialog`). Renders 4 times faster than clay, at 30 pictures a second (`"fps": 30` in story.json).
 - `styles.md` looks and formats already used and waiting.
 - `setup.sh` installs tools, voices and the speech checker (run first).
 - OLD flat cartoon, retired: `kit.py` characters (`person`: son, father, mother, guide, officer, doctor, doctor2, doctor3, surgeon (theatre cap), homedoc, aunt, aunt2, uncle, grandpa), props (`paper`, `hospital`, `plane`, `cloud`, `coin`, `badge`, `bubble` (speech), `logo`, `suitcase`, `tins`, `passport`, `umbrella`, `bird`, `parrot`...), text for all five languages.
@@ -22,7 +23,7 @@ Why: short English text videos (3-28 Dec 2026) averaged 38 views on YouTube and 
 - `queue.sh` puts finished videos and captions in `queue/<date>/`.
 - `stories/<date>-<slug>/story.json` words, speakers, labels, captions, timing. `scenes.js` the shots and `sound.py` the music and sounds of that story (`scenes.py` in the retired ones).
 - `ideas.md` story list and what has been used. `results.json` weekly numbers.
-`stories/2027-01-01-fox-cure` is the technical example for a film in which the characters speak (`story.json`, `scenes.js` with one function per shot, `sound.py`). Do not copy its look. The four stories before it are the retired flat cartoon.
+`stories/2027-01-01-fox-cure` and `stories/2027-01-01-level-one` are the technical examples for films in which the characters speak (`story.json`, `scenes.js` with one function per shot, `sound.py`, which can bring its own music). Do not copy their look. Read every word on the contact sheets in large before rendering: one pixel font joined the letters f and i so that "final" became a rude word, and drew B, C and 2 like other letters. The four stories before it are the retired flat cartoon.
 
 ## Making a story
 1. `story.json`: about 16-20 short lines per language (35-46 s of speech, 45-58 s video, never over 85 s). Same number of lines in every language. Write each language naturally, not word for word. `who` names the speaker of every line; prefer characters who speak to each other over a narrator. `gaps` = the pause after each line: leave 0.8 s or more where a joke needs to land.
@@ -38,6 +39,7 @@ Why: short English text videos (3-28 Dec 2026) averaged 38 views on YouTube and 
 - What worked so far (first day of numbers only): "Two doctors" (30 Dec), where every step was its own scene with a joke and the parrot, was watched 5.0 s on average on Facebook, against 2.9 s and 3.0 s for the first two stories, and its Russian version had the most views of that week on YouTube and Instagram. On Instagram it was watched 25 s on average and only 23 percent skipped it, against 7-12 s and about 50 percent for the others.
 - Something new to look at every 2-3 seconds: a new prop, expression, move or scene. Jokes in the drawing are welcome. Never plain text on a dark background.
 - Something to count, spot or wait for (the row of five flags that fills up, a snail that hides in the scenes) gives a reason to stay and to comment.
+- Let the viewer take part: a choice with a short countdown, then the answer. Leave about 2.5 s of silence in `gaps` for it.
 - One useful idea per video. The advice comes before the brand. The brand is only in the last 10 seconds.
 - Ends with "Send this to someone planning treatment in India".
 

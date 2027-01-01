@@ -4,8 +4,8 @@ One per day, never the same twice (see GUIDE.md, "A new look every day"). Mark i
 | Status | Look | Characters and world | Way of telling |
 |---|---|---|---|
 | used 2026-12-28 to 12-31, retired | Flat vector cartoon | Father, mother, son, presenter in a green jacket, parrot | Presenter explains numbered steps |
-| used 2027-01-01 | 3D clay, filmed like stop-motion | Fox in a top hat, old elephant, small mouse, owl doctor; toy market | Fable, the characters talk to each other |
-| waiting | Retro video game, big pixels, chip music | A tiny traveller with three hearts, level bosses, a score on screen | Every mistake costs a life, every right choice opens a door |
+| used 2027-01-01 | Arcade game in a 3D block world seen from above, pixel letters, hearts, 8-bit music | Grandma with blue glasses, taxi man, driver with a sign, robot gate, helper with headphones, orange cat; floating islands | The viewer plays: three questions A or B, 3-2-1 countdown, a wrong answer costs a heart, "How many hearts did you keep?" |
+| made 2027-01-01, in reserve (not posted yet) | 3D clay, filmed like stop-motion | Fox in a top hat, old elephant, small mouse, owl doctor; toy market | Fable, the characters talk to each other |
 | waiting | Film noir comic: black, white and one red, printed dots, panels that slam in | A cat detective in a raincoat, rain, neon, long shadows | "The case of...": clues, suspects, the reveal |
 | waiting | Pop-up book: folded paper in 3D, pages turn and houses stand up | Paper people without faces, paper sea, paper plane | A storyteller turns the pages, every page is a surprise |
 | waiting | Talking objects in glossy 3D | Things in a hospital bag at night: slippers, passport, phone, X-ray, tooth mug | They argue about who was forgotten |
@@ -15,4 +15,5 @@ One per day, never the same twice (see GUIDE.md, "A new look every day"). Mark i
 | waiting | One white line on a dark blue board, drawn in one go | A line that turns into a man, a plane, a bed, a house | No voice for the first seconds, only the line and sounds |
 | waiting | Nature documentary, soft fur-like 3D | Penguins or meerkats preparing a journey | A calm narrator observes the "species" |
 | waiting | Wooden toy train and blocks, top view | The train stops at every station of the treatment journey | The passenger changes the track |
+| waiting | Snow globe and train window: soft light, slow snow, small lit houses | A letter that travels from hand to hand | Nobody speaks, the letter is read aloud at the end |
 | waiting | Cooking show in bright plastic 3D | A nervous chef, ingredients with faces, a strict jury | A recipe: what goes in, what must never go in |

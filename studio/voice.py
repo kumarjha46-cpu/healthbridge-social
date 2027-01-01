@@ -36,6 +36,7 @@ def main(story, l, only=None):
             if best is None or r > best[0]: best = (r, y, sr, x)
             if r > .95: break
         r, y, sr, x = best
+        if who.get('robot'): n = np.arange(len(y))/sr; y = (.62*y+.5*y*np.sin(2*np.pi*who['robot']*n)).astype(np.float32); y = y/np.abs(y).max()*.9   # metal voice, after the check
         if sr != 44100: n = int(len(y)*44100/sr); y = np.interp(np.arange(n)*sr/44100, np.arange(len(y)), y).astype(np.float32); sr = 44100
         sf.write(f'{out}/{l}_{i:02d}.wav', y, sr); tot += len(y)/sr; ok = r > (.62 if l == 'bn' else .86); bad += [] if ok else [i]; print('LINE', l, i, round(r, 2), '' if ok else 'CHECK', '|', t, '|', x, flush=True)
     print('TOTAL', l, round(tot, 1), 's, lines to check:', bad, flush=True)

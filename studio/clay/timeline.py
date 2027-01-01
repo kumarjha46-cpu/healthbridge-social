@@ -54,7 +54,7 @@ def s_strum(up=1): o = np.zeros(int(1.5*SR)); [add(o, pluck(m, 1.4, .996, 2), i*
 def s_paper(d=.4): x = x_(d); return lp(noise(len(x)), 4)*(.5+.5*np.sign(np.sin(2*np.pi*24*x)))*np.sin(np.pi*x/d)
 def main(story, l):
     J = json.load(open(story+'/story.json')); out = f"{W}/{J['slug']}"; L = J['lines'][l]; V = [sf.read(f'{out}/voice/{l}_{i:02d}.wav')[0].astype(np.float32) for i in range(len(L))]; T, E = [], []; q = .1
-    for v, g in zip(V, J['gaps']): v *= .92/max(.05, np.abs(v).max()); r = np.sqrt(np.mean(v[np.abs(v) > .03]**2)); v *= min(1.25, .2/r); T.append(q); q += len(v)/SR; E.append(q); q += g
+    for v, g in zip(V, J['gaps']): v *= .92/max(.05, np.abs(v).max()); r = np.sqrt(np.mean(v[np.abs(v) > .03]**2)); v *= min(2.4, .2/r); v[:] = np.tanh(v*1.05)/1.05; T.append(q); q += len(v)/SR; E.append(q); q += g
     END = q; n = SR//30; env = np.zeros(int(END*30)+40)
     for t, v in zip(T, V):
         for k in range(len(v)//n): env[int(round(t*30))+k] = np.sqrt(np.mean(v[k*n:(k+1)*n]**2))
@@ -65,7 +65,7 @@ def main(story, l):
         st.append(o[:-1] if len(o) > 1 else o)
     json.dump(dict(T=T, E=E, END=END, who=J['who'], lines=L, env=[round(float(e), 3) for e in env]), open(f'{out}/tl_{l}.json', 'w'), ensure_ascii=False)
     N = int((END+1)*SR); vo, mu, fx = [np.zeros(N, np.float32) for _ in range(3)]; [add(vo, v, t) for v, t in zip(V, T)]; ns = dict(globals(), T=T, E=E, END=END, sent=lambda i: st[i]); exec(compile(open(story+'/sound.py').read(), 'sound.py', 'exec'), ns)
-    for m in ns['MUSIC']: band(mu, *m)
-    for nme, t, g, *a in ns['FX']: add(fx, globals()['s_'+nme](*a), t, g)
-    e = np.convolve(np.abs(vo)[::50], np.ones(106)/106, 'same').repeat(50)[:N]; e = np.pad(e, (0, N-len(e))); mu *= 1-.55*np.clip(e/.06, 0, 1); x = (vo*.98+fx*.36+mu*.34)[:int(END*SR)]; f = int(.35*SR); x[-f:] *= np.linspace(1, 0, f); x = np.tanh(x*1.1)/np.tanh(1.1); x *= .9/np.abs(x).max(); sf.write(f'{out}/{l}.wav', x, SR); print(l, 'length', round(END, 1), 's')
+    for m in ns['MUSIC']: ns['band'](mu, *m)   # a story can bring its own band() and s_... sounds in sound.py
+    for nme, t, g, *a in ns['FX']: add(fx, ns['s_'+nme](*a), t, g)
+    e = np.convolve(np.abs(vo)[::50], np.ones(106)/106, 'same').repeat(50)[:N]; e = np.pad(e, (0, N-len(e))); mu *= 1-.55*np.clip(e/.06, 0, 1); x = (vo*.98+fx*.36+mu*.34*ns.get('MUSIC_GAIN', 1))[:int(END*SR)]; f = int(.35*SR); x[-f:] *= np.linspace(1, 0, f); x = np.tanh(x*1.1)/np.tanh(1.1); x *= .9/np.abs(x).max(); sf.write(f'{out}/{l}.wav', x, SR); print(l, 'length', round(END, 1), 's')
 if __name__ == '__main__': J = json.load(open(sys.argv[1]+'/story.json')); [main(sys.argv[1], l) for l in (J['lines'] if sys.argv[2] == 'all' else [sys.argv[2]])]

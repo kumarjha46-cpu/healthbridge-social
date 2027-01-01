@@ -2,8 +2,8 @@
 // node clay/render.js stories/<slug> <lang> render                    -> $HB_WORK/<slug>/<lang>.mp4 (run voice.py and clay/timeline.py first)
 // node clay/render.js <page.js> <lang> still 0,1,2 540                 -> tries out a single module (for example a new cast)
 const http = require('http'), fs = require('fs'), path = require('path'), {spawn, execFileSync} = require('child_process'), {chromium} = require('playwright');
-const [,, STORY, LG, MODE, TS, WD] = process.argv, ST = path.resolve(__dirname, '..'), WORK = process.env.HB_WORK || '/home/claude/hb_work', THREE = process.env.HB_THREE || WORK+'/three/node_modules/three', FPS = 15;
-const mod = STORY.endsWith('.js'), dir = path.resolve(STORY), J = mod ? {slug: 'test'} : JSON.parse(fs.readFileSync(dir+'/story.json')), OUT = `${WORK}/${J.slug}`; fs.mkdirSync(OUT, {recursive: true});
+const [,, STORY, LG, MODE, TS, WD] = process.argv, ST = path.resolve(__dirname, '..'), WORK = process.env.HB_WORK || '/home/claude/hb_work', THREE = process.env.HB_THREE || WORK+'/three/node_modules/three';
+const mod = STORY.endsWith('.js'), dir = path.resolve(STORY), J = mod ? {slug: 'test'} : JSON.parse(fs.readFileSync(dir+'/story.json')), OUT = `${WORK}/${J.slug}`; fs.mkdirSync(OUT, {recursive: true}); const FPS = J.fps || 15;   // 15 = stop-motion, 30 = smooth
 const MIME = {'.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.woff2': 'font/woff2', '.ttf': 'font/ttf'};
 const srv = http.createServer((q, s) => { const u = decodeURIComponent(q.url.split('?')[0]), p = path.normalize(u.startsWith('/three/') ? THREE+u.slice(6) : u.startsWith('/work/') ? WORK+u.slice(5) : ST+u.replace('/studio', '')); fs.readFile(p, (e, d) => { if (e) { s.writeHead(404); return s.end(); } s.writeHead(200, {'content-type': MIME[path.extname(p)] || 'application/octet-stream', 'cache-control': 'no-store'}); s.end(d); }); });
 srv.listen(0, async () => {
